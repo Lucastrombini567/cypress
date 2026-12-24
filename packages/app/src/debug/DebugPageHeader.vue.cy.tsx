@@ -126,7 +126,7 @@ describe('<DebugPageHeader />', {
         gqlVal.commitInfo.summary = longText
 
         return (
-          <DebugPageHeader gql={gqlVal} commitsAhead={1} class="overflow-auto resize" />
+          <DebugPageHeader gql={gqlVal} commitsAhead={1} class='overflow-auto resize' />
         )
       },
     })

@@ -11,10 +11,10 @@ const types = {
 
 const renderStatusIndicator = (text: string, status: StatusIndicatorType) => {
   return (
-    <span class="text-center inline">
+    <span class='text-center inline'>
       {status}
       <StatusIndicator
-        class="inline"
+        class='inline'
         type={status}
       >
         {text}
@@ -26,9 +26,9 @@ const renderStatusIndicator = (text: string, status: StatusIndicatorType) => {
 describe('<StatusIndicator />', () => {
   it('renders all states', () => {
     cy.mount(() => (
-      <div class="p-12">
-        <h1 class="pb-4 text-2xl">Status Indicators</h1>
-        <div class="gap-4 inline-flex">
+      <div class='p-12'>
+        <h1 class='pb-4 text-2xl'>Status Indicators</h1>
+        <div class='gap-4 inline-flex'>
           {Object.entries(types).map(([type, text]) => renderStatusIndicator(text, type as StatusIndicatorType))}
         </div>
       </div>

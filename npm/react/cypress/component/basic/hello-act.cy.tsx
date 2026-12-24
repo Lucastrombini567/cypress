@@ -15,10 +15,10 @@ it('renders with or without a name', () => {
   mount(<Hello />)
   cy.contains('Hey, stranger').should('be.visible')
 
-  mount(<Hello name="Jenny" />)
+  mount(<Hello name='Jenny' />)
   cy.contains('h1', 'Hello, Jenny!').should('be.visible')
 
-  mount(<Hello name="Margaret" />)
+  mount(<Hello name='Margaret' />)
   cy.contains('h1', 'Hello, Margaret!').should('be.visible')
 })
 

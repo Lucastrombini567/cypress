@@ -26,17 +26,17 @@ const dragHandleToClientX = (panel: DraggablePanel, x: number) => {
 
 // slot content
 const slotContents = {
-  panel1: () => <div class="h-full bg-emerald-100">panel1</div>,
-  panel2: () => <div class="h-full bg-purple-300">panel2</div>,
-  panel3: () => <div class="grow h-full bg-indigo-100">panel3</div>,
-  panel4: () => <div class="h-full bg-yellow-100">panel4</div>,
+  panel1: () => <div class='h-full bg-emerald-100'>panel1</div>,
+  panel2: () => <div class='h-full bg-purple-300'>panel2</div>,
+  panel3: () => <div class='grow h-full bg-indigo-100'>panel3</div>,
+  panel4: () => <div class='h-full bg-yellow-100'>panel4</div>,
 }
 
 describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
   describe('the panels resize as expected', () => {
     beforeEach(() => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels
             maxTotalWidth={1500}
             v-slots={slotContents}
@@ -116,8 +116,8 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
   describe('when panel 4 is shown', { viewportWidth: 2000 }, () => {
     beforeEach(() => {
       cy.mount(() => (
-        <div class="flex">
-          <div class="h-screen">
+        <div class='flex'>
+          <div class='h-screen'>
             <ResizablePanels
               maxTotalWidth={2000}
               v-slots={slotContents}
@@ -241,9 +241,9 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
   describe('when there is a side nav', () => {
     it('handles being offset by some distance on the left', () => {
       cy.mount(() => (
-        <div class="flex">
+        <div class='flex'>
           <div class='bg-green-600 text-white w-[100px]'> 100px wide sidebar</div>
-          <div class="grow h-screen">
+          <div class='grow h-screen'>
             <ResizablePanels
               maxTotalWidth={1500}
               v-slots={slotContents}
@@ -270,7 +270,7 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
   describe('when panels are hidden', () => {
     it('panel 1 can be hidden with a prop', () => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels
             maxTotalWidth={1500}
             v-slots={slotContents}
@@ -288,7 +288,7 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
 
     it('panel 2 can be hidden with a prop', () => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels
             maxTotalWidth={1500}
             v-slots={slotContents}
@@ -307,7 +307,7 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
 
     it('Panel 3 resizes correctly when all panels are hidden', () => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels
             maxTotalWidth={1500}
             v-slots={slotContents}
@@ -324,7 +324,7 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
 
     it('Panel 3 resizes correctly when panels 1 and 2 are hidden and panel 4 is shown', () => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels
             maxTotalWidth={1500}
             v-slots={slotContents}
@@ -345,7 +345,7 @@ describe('<ResizablePanels />', { viewportWidth: 1500 }, () => {
   describe('panel attributes', () => {
     it('should have the correct aut-panel identifiers', () => {
       cy.mount(() => (
-        <div class="h-screen">
+        <div class='h-screen'>
           <ResizablePanels maxTotalWidth={1500} v-slots={slotContents} />
         </div>
       ))

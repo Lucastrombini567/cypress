@@ -9,7 +9,7 @@ const RenderInPortal = ({ children }: { children: React.ReactNode }) => {
 describe('Portals', () => {
   it('renders content inside the portal', () => {
     mount(
-      <div id="component">
+      <div id='component'>
         <p>Hello World!</p>
         <RenderInPortal>
           <p> I am in portal </p>

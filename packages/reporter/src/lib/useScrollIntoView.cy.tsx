@@ -24,11 +24,11 @@ const TestComponent = ({ appState, testState, isStudioActive }: {
 
   return (
     <div>
-      <div data-cy="mounted-status">{isMounted ? 'mounted' : 'not-mounted'}</div>
-      <div ref={containerRef} data-cy="scroll-container" style={{ height: '100px', width: '100px' }}>
+      <div data-cy='mounted-status'>{isMounted ? 'mounted' : 'not-mounted'}</div>
+      <div ref={containerRef} data-cy='scroll-container' style={{ height: '100px', width: '100px' }}>
         Scroll target
       </div>
-      <button data-cy="scroll-button" onClick={scrollIntoView}>
+      <button data-cy='scroll-button' onClick={scrollIntoView}>
         Scroll
       </button>
     </div>
@@ -72,7 +72,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={mockAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -90,7 +90,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={runningAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -107,7 +107,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={studioAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={true}
       />,
     )
@@ -124,7 +124,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={disabledAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={true}
       />,
     )
@@ -143,7 +143,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={runningAppState}
-        testState="processing"
+        testState='processing'
         isStudioActive={false}
       />,
     )
@@ -161,7 +161,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={inactiveAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -180,7 +180,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={runningAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -201,7 +201,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={inactiveAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -243,7 +243,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={mockAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -261,7 +261,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={runningAppState}
-        testState="passed"
+        testState='passed'
         isStudioActive={false}
       />,
     )
@@ -301,7 +301,7 @@ describe('useScrollIntoView', () => {
     cy.mount(
       <TestComponent
         appState={runningAppState}
-        testState="passed"
+        testState='passed'
       />,
     )
 

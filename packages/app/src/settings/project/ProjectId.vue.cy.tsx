@@ -15,7 +15,7 @@ describe('<ProjectId />', () => {
         set(result, 'currentProject.projectId', givenProjectId)
       },
       render: (gqlVal) => (
-        <div class="py-4 px-8">
+        <div class='py-4 px-8'>
           <ProjectId
             gql={gqlVal}
           />

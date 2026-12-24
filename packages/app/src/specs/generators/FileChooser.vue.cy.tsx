@@ -207,7 +207,7 @@ describe('<FileChooser />', () => {
 
       cy.mount(() => (
         <div>
-          <button data-testid="toggle-button" onClick={() => loading.value = !loading.value}>Toggle Loading</button>
+          <button data-testid='toggle-button' onClick={() => loading.value = !loading.value}>Toggle Loading</button>
           <FileChooser files={allFiles} loading={loading.value} extensionPattern={extensionPattern} />
         </div>
       ))

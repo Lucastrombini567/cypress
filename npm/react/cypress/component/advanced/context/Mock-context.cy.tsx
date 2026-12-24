@@ -6,7 +6,7 @@ import { Toolbar } from './Toolbar'
 describe('Mocking context', () => {
   it('passes given value', () => {
     mount(
-      <ThemeContext.Provider value="mocked">
+      <ThemeContext.Provider value='mocked'>
         <Toolbar />
       </ThemeContext.Provider>,
     )

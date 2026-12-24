@@ -52,7 +52,7 @@ const StatusIcon = ({ test }: { test: Test }) => {
   }
 
   // processing state or default state
-  return <IconStatusQueuedOutline className={className} data-cy='queued-icon' size='16' strokeColor="gray-700" />
+  return <IconStatusQueuedOutline className={className} data-cy='queued-icon' size='16' strokeColor='gray-700' />
 }
 
 interface StudioTestProps {

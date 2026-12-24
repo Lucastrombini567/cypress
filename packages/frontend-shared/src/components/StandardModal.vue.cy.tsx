@@ -13,7 +13,7 @@ describe('<StandardModal />', { viewportWidth: 800, viewportHeight: 400 }, () =>
 
       cy.mount(
         <StandardModal
-          class="w-[400px]"
+          class='w-[400px]'
           modelValue={isOpen.value}
           title={title}
         >{body}
@@ -39,7 +39,7 @@ describe('<StandardModal />', { viewportWidth: 800, viewportHeight: 400 }, () =>
     it('does not render helpLink when noHelp is true', () => {
       cy.mount(
         <StandardModal
-          class="w-[400px]"
+          class='w-[400px]'
           modelValue={true}
           noHelp={true}
           title={title}
@@ -63,10 +63,10 @@ describe('<StandardModal />', { viewportWidth: 800, viewportHeight: 400 }, () =>
     it('bare variant renders without padding in body', () => {
       cy.mount(
         <StandardModal
-          class="w-[400px]"
+          class='w-[400px]'
           modelValue={true}
           title={title}
-          variant="bare"
+          variant='bare'
         >{body}
         </StandardModal>,
       )
@@ -98,8 +98,8 @@ describe('<StandardModal />', { viewportWidth: 800, viewportHeight: 400 }, () =>
 
     it('automatically closes tooltips on open', () => {
       const tooltipSlots = {
-        default: () => <div data-cy="tooltip-trigger">Trigger</div>,
-        popper: () => <div data-cy="tooltip-content">Tooltip Content</div>,
+        default: () => <div data-cy='tooltip-trigger'>Trigger</div>,
+        popper: () => <div data-cy='tooltip-content'>Tooltip Content</div>,
       }
       const modalSlots = {
         default: () => <div>Modal Content!</div>,
@@ -145,7 +145,7 @@ describe('<StandardModal />', { viewportWidth: 800, viewportHeight: 400 }, () =>
 
       cy.mount(
         <StandardModal
-          class="w-[400px]"
+          class='w-[400px]'
           modelValue={isOpen.value}
           title={title}
           {...props}

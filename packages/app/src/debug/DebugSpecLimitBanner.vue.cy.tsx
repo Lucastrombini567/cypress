@@ -5,7 +5,7 @@ describe('<DebugSpecLimitBanner />', () => {
     cy.mount(() => (
       <DebugSpecLimitBanner
         failedTestCount={120}
-        cloudRunUrl="#"
+        cloudRunUrl='#'
       />
     ))
 

@@ -7,7 +7,7 @@ describe('<RunTag />', () => {
       render () {
         return (
           <RunTag
-            label="test-label"
+            label='test-label'
           />
         )
       },
@@ -22,9 +22,9 @@ describe('<RunTag />', () => {
       render () {
         return (
           <RunTag
-            label="test-label"
-            icon={<span data-cy="test-dummy-icon">z</span>}
-            iconLabel="test-sr-text"
+            label='test-label'
+            icon={<span data-cy='test-dummy-icon'>z</span>}
+            iconLabel='test-sr-text'
           />
         )
       },

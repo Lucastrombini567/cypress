@@ -61,7 +61,7 @@ const Sessions: React.FC<SessionPanelProps> = ({ model }) => {
           headerClass='hook-header'
           headerExtras={(
             <div
-              className="clear-sessions"
+              className='clear-sessions'
               onClick={() => events.emit('clear:all:sessions')}
             >
               <span><BanIcon /> Clear All Sessions</span>

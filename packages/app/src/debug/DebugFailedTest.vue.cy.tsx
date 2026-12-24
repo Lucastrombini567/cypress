@@ -108,7 +108,7 @@ describe('<DebugFailedTest/>', () => {
     }
 
     cy.mount(() => (
-      <div data-cy="test-group">
+      <div data-cy='test-group'>
         <DebugFailedTest failedTestsResult={[testResult]} groups={[group1]} expandable={false} />
       </div>
     ))
@@ -156,7 +156,7 @@ describe('<DebugFailedTest/>', () => {
     ]
 
     cy.mount(() => (
-      <div data-cy="test-group">
+      <div data-cy='test-group'>
         <DebugFailedTest failedTestsResult={testResults} groups={[group1, group2]} expandable={true} />
       </div>
     ))
@@ -177,7 +177,7 @@ describe('<DebugFailedTest/>', () => {
     }
 
     cy.mount(() => (
-      <div data-cy="test-group">
+      <div data-cy='test-group'>
         <DebugFailedTest failedTestsResult={[testResult]} groups={[group1]} expandable={false} />
       </div>
     ))
@@ -190,7 +190,7 @@ describe('<DebugFailedTest/>', () => {
 
   it('conditionally renders artifacts', () => {
     const render = (testResult: TestResults) => cy.mount(() => (
-      <div data-cy="test-group">
+      <div data-cy='test-group'>
         <DebugFailedTest failedTestsResult={[testResult]} groups={[group1]} expandable={false} />
       </div>
     ))

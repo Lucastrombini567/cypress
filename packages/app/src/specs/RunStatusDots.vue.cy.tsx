@@ -19,8 +19,8 @@ function mountWithRuns (runs: Required<CloudSpecRun>[]) {
 
   cy.mount(() => {
     return (
-      <div class="flex justify-center">
-        <RunStatusDots gql={gql} specFileExtension=".cy.ts" specFileName="spec" />
+      <div class='flex justify-center'>
+        <RunStatusDots gql={gql} specFileExtension='.cy.ts' specFileName='spec' />
       </div>
     )
   })
@@ -29,8 +29,8 @@ function mountWithRuns (runs: Required<CloudSpecRun>[]) {
 function mountWithNoData () {
   cy.mount(() => {
     return (
-      <div class="flex justify-center">
-        <RunStatusDots gql={null} specFileExtension=".cy.ts" specFileName="spec" />
+      <div class='flex justify-center'>
+        <RunStatusDots gql={null} specFileExtension='.cy.ts' specFileName='spec' />
       </div>
     )
   })

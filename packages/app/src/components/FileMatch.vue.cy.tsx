@@ -39,7 +39,7 @@ describe('<FileMatch />', { viewportWidth: 600, viewportHeight: 300 }, () => {
       }
 
       cy.mount(() => (
-        <div class="p-12 resize overflow-auto">
+        <div class='p-12 resize overflow-auto'>
           <FileMatch
             matches={matches}
             extensionPattern={extensionPattern.value}

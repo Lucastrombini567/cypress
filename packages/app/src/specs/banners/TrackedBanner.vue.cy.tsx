@@ -4,7 +4,7 @@ import { TrackedBanner_RecordBannerSeenDocument, TrackedBanner_SetProjectStateDo
 
 describe('<TrackedBanner />', () => {
   it('should pass through props and child content', () => {
-    cy.mount({ render: () => <TrackedBanner bannerId="test-banner" dismissible hasBannerBeenShown={false} eventData={{} as any}>Test Content</TrackedBanner> })
+    cy.mount({ render: () => <TrackedBanner bannerId='test-banner' dismissible hasBannerBeenShown={false} eventData={{} as any}>Test Content</TrackedBanner> })
 
     cy.findByText('Test Content').should('be.visible')
     cy.findByTestId('alert-suffix-icon').should('be.visible')
@@ -22,7 +22,7 @@ describe('<TrackedBanner />', () => {
     })
 
     // Initially mount as visible
-    cy.mount({ render: () => <TrackedBanner data-cy="banner" bannerId="test-banner" v-model={shown.value} hasBannerBeenShown={false} eventData={{} as any} /> })
+    cy.mount({ render: () => <TrackedBanner data-cy='banner' bannerId='test-banner' v-model={shown.value} hasBannerBeenShown={false} eventData={{} as any} /> })
 
     cy.get('[data-cy="banner"]').as('banner')
 
@@ -44,7 +44,7 @@ describe('<TrackedBanner />', () => {
     })
 
     // Initially mount as visible
-    cy.mount({ render: () => <TrackedBanner data-cy="banner" bannerId="test-banner" v-model={shown.value} dismissible hasBannerBeenShown={false} eventData={{} as any} /> })
+    cy.mount({ render: () => <TrackedBanner data-cy='banner' bannerId='test-banner' v-model={shown.value} dismissible hasBannerBeenShown={false} eventData={{} as any} /> })
 
     cy.get('[data-cy="banner"]').as('banner')
 
@@ -90,7 +90,7 @@ describe('<TrackedBanner />', () => {
         eventData = reactive({ campaign: 'CAM', medium: 'MED', cohort: 'COH' })
 
         cy.mount({
-          render: () => <TrackedBanner bannerId="test-banner" hasBannerBeenShown={hasBannerBeenShown.value} eventData={eventData} />,
+          render: () => <TrackedBanner bannerId='test-banner' hasBannerBeenShown={hasBannerBeenShown.value} eventData={eventData} />,
         })
       })
 
@@ -115,7 +115,7 @@ describe('<TrackedBanner />', () => {
 
       beforeEach(() => {
         eventData = reactive({ campaign: 'CAM', medium: 'MED', cohort: undefined })
-        cy.mount({ render: () => <TrackedBanner bannerId="test-banner" hasBannerBeenShown={true} eventData={eventData} /> })
+        cy.mount({ render: () => <TrackedBanner bannerId='test-banner' hasBannerBeenShown={true} eventData={eventData} /> })
       })
 
       it('should not record event', () => {
@@ -127,7 +127,7 @@ describe('<TrackedBanner />', () => {
     context('when eventData is undefined', () => {
       it('should not record event', () => {
         cy.mount({
-          render: () => <TrackedBanner bannerId="test-banner" hasBannerBeenShown={false} eventData={undefined} />,
+          render: () => <TrackedBanner bannerId='test-banner' hasBannerBeenShown={false} eventData={undefined} />,
         })
 
         cy.get('@recordEvent').should('not.have.been.called')

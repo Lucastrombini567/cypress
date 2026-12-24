@@ -4,7 +4,7 @@ describe('<BaseLink />', () => {
   it('renders with default styles', { viewportWidth: 100, viewportHeight: 60 }, () => {
     cy.mount(() => (
       <BaseLink
-        href="http://test.test"
+        href='http://test.test'
       >
         Test Link
       </BaseLink>
@@ -17,9 +17,9 @@ describe('<BaseLink />', () => {
   it('allows opt out default styles', { viewportWidth: 100, viewportHeight: 60 }, () => {
     cy.mount(() => (
       <BaseLink
-        href="http://test.test"
+        href='http://test.test'
         useDefaultHocus={false}
-        class="text-blue-500"
+        class='text-blue-500'
       >
         Test Link
       </BaseLink>

@@ -12,7 +12,7 @@ describe('Button component', function () {
     const ref = React.createRef<HTMLButtonElement>()
 
     mount(
-      <Button className="testing" ref={ref}>
+      <Button className='testing' ref={ref}>
         Hello, World
       </Button>,
     )

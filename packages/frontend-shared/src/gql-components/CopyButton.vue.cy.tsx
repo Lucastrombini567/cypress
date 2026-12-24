@@ -5,7 +5,7 @@ describe('<CopyButton />', { viewportHeight: 80, viewportWidth: 120 }, () => {
   it('copies text to clipboard', () => {
     cy.mount(() => (
       <>
-        <CopyButton text="Foobar" />
+        <CopyButton text='Foobar' />
       </>
     ))
     .get('button')
@@ -32,7 +32,7 @@ describe('<CopyButton />', { viewportHeight: 80, viewportWidth: 120 }, () => {
   it('noIcon hides the icon', () => {
     cy.mount(() => (
       <>
-        <CopyButton text="Foobar" noIcon={true} />
+        <CopyButton text='Foobar' noIcon={true} />
       </>
     ))
     .get('svg')

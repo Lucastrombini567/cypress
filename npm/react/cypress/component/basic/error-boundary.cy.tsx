@@ -34,7 +34,7 @@ describe('Error Boundary', () => {
     })
 
     mount(
-      <ErrorBoundary name="ChildWithError">
+      <ErrorBoundary name='ChildWithError'>
         <ChildWithError />
       </ErrorBoundary>,
     )

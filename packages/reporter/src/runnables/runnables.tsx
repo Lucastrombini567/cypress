@@ -48,7 +48,7 @@ const RunnablesEmptyState = ({ spec, studioEnabled, eventManager = events }: Run
   return (
     <div className='no-tests'>
       <h2>
-        <WarningIcon className="warning-icon" />No tests found.
+        <WarningIcon className='warning-icon' />No tests found.
       </h2>
       <p>Cypress could not detect tests in this file.</p>
       {!isAllSpecs && (
@@ -62,7 +62,7 @@ const RunnablesEmptyState = ({ spec, studioEnabled, eventManager = events }: Run
           }}
           >
             <a
-              href="#"
+              href='#'
               onClick={(event) => {
               event.preventDefault()
             }}
@@ -74,7 +74,7 @@ const RunnablesEmptyState = ({ spec, studioEnabled, eventManager = events }: Run
           {studioEnabled && (
             <>
               <a
-                data-cy="studio-create-test"
+                data-cy='studio-create-test'
                 className='open-studio'
                 onClick={_launchStudio}
               >

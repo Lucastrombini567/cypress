@@ -7,7 +7,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
   const mountFragmentWithData = (data = {}) => {
     cy.mountFragment(HeaderBar_HeaderBarContentFragmentDoc, {
       render: (gqlVal) => (
-        <div class="border-current border h-[700px] resize overflow-auto">
+        <div class='border-current border h-[700px] resize overflow-auto'>
           <HeaderBarContent gql={{ ...gqlVal, ...data }} />
         </div>
       ),
@@ -16,7 +16,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
 
   it('renders with functional browser menu when show-browsers prop is true', () => {
     cy.mountFragment(HeaderBar_HeaderBarContentFragmentDoc, {
-      render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
+      render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
     })
 
     cy.findByTestId('top-nav-active-browser')
@@ -176,7 +176,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
           result.currentProject = null
         },
         render: (gqlVal) => (
-          <div class="border-current border h-[700px] resize overflow-auto">
+          <div class='border-current border h-[700px] resize overflow-auto'>
             <HeaderBarContent gql={gqlVal} />
           </div>
         ),
@@ -264,7 +264,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
         }
       },
       render: (gqlVal) => (
-        <div class="border-current border h-[700px] resize overflow-auto">
+        <div class='border-current border h-[700px] resize overflow-auto'>
           <HeaderBarContent gql={gqlVal} />
         </div>
       ),
@@ -313,7 +313,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
         result.cloudViewer = cloudViewer
         result.cloudViewer.__typename = 'CloudUser'
       },
-      render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} /></div>,
+      render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} /></div>,
     })
 
     cy.getByRole('button', { name: 'Profile and logout' }).click()
@@ -325,7 +325,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
 
   it('Shows a page name instead of project when a page name is provided', () => {
     cy.mountFragment(HeaderBar_HeaderBarContentFragmentDoc, {
-      render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} pageName="Test Page" /></div>,
+      render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} pageName='Test Page' /></div>,
     })
 
     cy.contains('Project').should('not.exist')
@@ -337,7 +337,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
       context('opens on click', () => {
         beforeEach(() => {
           cy.mountFragment(HeaderBar_HeaderBarContentFragmentDoc, {
-            render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
+            render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
           })
 
           cy.contains('Docs').click()
@@ -383,7 +383,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
                 projectId.value = options?.projectId
               }
             },
-            render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} show-browsers={true} allowAutomaticPromptOpen={true} /></div>,
+            render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} show-browsers={true} allowAutomaticPromptOpen={true} /></div>,
           })
 
           // Auto-opening prompts wait 2000ms after mount before opening
@@ -443,7 +443,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
                 promptsShown: {},
               }
             },
-            render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
+            render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
           })
 
           cy.contains('Optimize your tests in CI by following these guides.').should('not.exist')
@@ -459,7 +459,7 @@ describe('<HeaderBarContent />', { viewportWidth: 1000, viewportHeight: 750 }, (
       context('opens on click', () => {
         beforeEach(() => {
           cy.mountFragment(HeaderBar_HeaderBarContentFragmentDoc, {
-            render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
+            render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><HeaderBarContent gql={gqlVal} show-browsers={true} /></div>,
           })
 
           cy.contains('Docs').click()

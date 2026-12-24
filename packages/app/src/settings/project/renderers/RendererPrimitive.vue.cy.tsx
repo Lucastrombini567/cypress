@@ -4,7 +4,7 @@ import RenderPrimitive from './RenderPrimitive.vue'
 function mountWithPrimitive (value: string | number | null, from: string) {
   cy.mount(() => {
     return (
-      <div class="p-12 overflow-auto">
+      <div class='p-12 overflow-auto'>
         <RenderPrimitive
           from={from}
           value={value}

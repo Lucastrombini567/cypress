@@ -5,32 +5,32 @@ describe('<FlakySpecSummary />', () => {
     cy.mount(() => (
       <div>
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="low"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='low'
           totalFlakyRuns={4}
           totalRuns={50}
           runsSinceLastFlake={15}
         />
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="medium"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='medium'
           totalFlakyRuns={14}
           totalRuns={50}
           runsSinceLastFlake={5}
         />
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={24}
           totalRuns={50}
           runsSinceLastFlake={2}
         />
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
+          specName='test'
+          specExtension='.cy.tsx'
           severity='unknown_value'
           // @ts-expect-error - checks that the component tolerates a null count, which the prop type excludes
           totalFlakyRuns={null}
@@ -50,9 +50,9 @@ describe('<FlakySpecSummary />', () => {
     it('should round up to next integer if less than 99%', () => {
       cy.mount(
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={888}
           totalRuns={1000}
           runsSinceLastFlake={2}
@@ -65,9 +65,9 @@ describe('<FlakySpecSummary />', () => {
     it('should round down if between 99 and 100%', () => {
       cy.mount(
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={999}
           totalRuns={1000}
           runsSinceLastFlake={2}
@@ -82,9 +82,9 @@ describe('<FlakySpecSummary />', () => {
     it('should handle zero flaky runs and zero runs since last flake', () => {
       cy.mount(
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={0}
           totalRuns={1000}
           runsSinceLastFlake={0}
@@ -98,9 +98,9 @@ describe('<FlakySpecSummary />', () => {
     it('should handle 1 flaky run and 1 run since last flake', () => {
       cy.mount(
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={1}
           totalRuns={1000}
           runsSinceLastFlake={1}
@@ -114,9 +114,9 @@ describe('<FlakySpecSummary />', () => {
     it('should handle multiple flaky runs and multiple runs since last flake', () => {
       cy.mount(
         <FlakySpecSummary
-          specName="test"
-          specExtension=".cy.tsx"
-          severity="high"
+          specName='test'
+          specExtension='.cy.tsx'
+          severity='high'
           totalFlakyRuns={2}
           totalRuns={1000}
           runsSinceLastFlake={2}

@@ -17,11 +17,11 @@ const Switch: React.FC<Props> = observer(({ value, 'data-cy': dataCy, size = 'lg
     <button
       data-cy={dataCy}
       className={`switch switch-${size}`}
-      role="switch"
+      role='switch'
       aria-checked={value}
       onClick={_onClick}
     >
-      <span className="indicator" />
+      <span className='indicator' />
     </button>
   )
 })

@@ -8,7 +8,7 @@ describe('Stateless component', () => {
     // so we can easily get it later with cy.get('@greeting')
     const spy = cy.spy().as('greeting')
 
-    mount(<HelloWorld name="Test Aficionado" click={spy} />)
+    mount(<HelloWorld name='Test Aficionado' click={spy} />)
   })
 
   it('shows link', () => {

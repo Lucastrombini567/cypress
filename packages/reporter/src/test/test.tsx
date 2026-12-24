@@ -46,7 +46,7 @@ const Test: React.FC<TestProps> = observer(({ model, events: eventsProps = event
   const _header = () => {
     return (
       <>
-        <StateIcon aria-hidden className="runnable-state-icon" state={model.state} />
+        <StateIcon aria-hidden className='runnable-state-icon' state={model.state} />
         <span className='runnable-title'>
           <span>{model.title}</span>
           <span className='visually-hidden'>{model.state}</span>
@@ -71,7 +71,7 @@ const Test: React.FC<TestProps> = observer(({ model, events: eventsProps = event
           key={`studio-command-${model}`}
           content={(
             <div className='flex items-center py-[8px] px-[8px]'>
-              <div><IconCypressStudio className="mr-[10px]" /></div>
+              <div><IconCypressStudio className='mr-[10px]' /></div>
               <div className='text-sm text-gray-700'>Edit in Studio</div>
             </div>
           )}

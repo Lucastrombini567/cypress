@@ -5,7 +5,7 @@ const Login = () => {
   return (
     <div>
       <div>Login by clicking below</div>
-      <a href="/foo">click me</a>
+      <a href='/foo'>click me</a>
     </div>
   )
 }

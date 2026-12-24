@@ -129,7 +129,7 @@ interface NavColumnsProps {
 const NavColumns: React.FC<NavColumnsProps> = observer(({ model, isPinned, toggleColumnPin }) => (
   <>
     <div className='command-number-column' onClick={toggleColumnPin}>
-      {model._isPending() && <RunningIcon data-cy="reporter-running-icon" className='command-running-icon' />}
+      {model._isPending() && <RunningIcon data-cy='reporter-running-icon' className='command-running-icon' />}
       {(!model._isPending() && isPinned) && <PinIcon className='command-pin' />}
       {(!model._isPending() && !isPinned) && model.number}
     </div>
@@ -586,19 +586,19 @@ const Command: React.FC<CommandProps> = observer(({ model, aliasesWithDuplicates
                   onClick={(e) => e.stopPropagation()}
                 >
                   <Button
-                    variant="outline-purple-dark-mode"
-                    size="20"
+                    variant='outline-purple-dark-mode'
+                    size='20'
                     onClick={async (e) => {
                       e.stopPropagation()
                       const result = await getFeedbackUrl()
 
                       events.emit('external:open', result)
                     }}
-                    className="command-prompt-get-feedback mr-1 whitespace-nowrap"
+                    className='command-prompt-get-feedback mr-1 whitespace-nowrap'
                   >
                     <IconGeneralChatBubble
-                      strokeColor="purple-400"
-                      fillColor="purple-900"
+                      strokeColor='purple-400'
+                      fillColor='purple-900'
                       size='16'
                       className='pr-1'
                     />
@@ -606,13 +606,13 @@ const Command: React.FC<CommandProps> = observer(({ model, aliasesWithDuplicates
                   </Button>
                   {shouldShowCodeButton && (
                     <Button
-                      variant="indigo-dark-mode"
-                      size="20"
+                      variant='indigo-dark-mode'
+                      size='20'
                       onClick={(e) => {
                         e.stopPropagation()
                         events.emit('prompt:get-code', { testId: model.testId, logId: model.id })
                       }}
-                      className="command-prompt-get-code mr-1 whitespace-nowrap"
+                      className='command-prompt-get-code mr-1 whitespace-nowrap'
                     >
                       <IconTechnologyAngleBrackets
                         className='command-prompt-get-code-indicator pr-1'

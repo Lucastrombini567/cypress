@@ -12,7 +12,7 @@ describe('RecordRunModal', () => {
       setPreferencesStub(JSON.parse(value))
     })
 
-    cy.mount(<RecordRunModalVue utmMedium="Nav" />)
+    cy.mount(<RecordRunModalVue utmMedium='Nav' />)
 
     cy.contains('Record your first run').should('be.visible')
     cy.findByTestId('copy-button').should('be.visible')
@@ -26,7 +26,7 @@ describe('RecordRunModal', () => {
   it('calls close when X is clicked', () => {
     const closeStub = cy.stub()
 
-    cy.mount(<RecordRunModalVue onCancel={closeStub} utmMedium="Nav" />)
+    cy.mount(<RecordRunModalVue onCancel={closeStub} utmMedium='Nav' />)
 
     cy.getByRole('button', { name: 'Close' }).click()
     cy.then(() => {
@@ -35,13 +35,13 @@ describe('RecordRunModal', () => {
   })
 
   it('sends UTM parameters with help link', () => {
-    cy.mount(<RecordRunModalVue utmMedium="Nav" utmContent="content" />)
+    cy.mount(<RecordRunModalVue utmMedium='Nav' utmContent='content' />)
 
     cy.contains('Need help').should('have.attr', 'href', 'https://on.cypress.io/cypress-run-record-key?utm_medium=Nav&utm_source=Binary%3A+Launchpad&utm_content=content')
   })
 
   it('sends UTM parameters with help link without UTM content prop', () => {
-    cy.mount(<RecordRunModalVue utmMedium="Nav" />)
+    cy.mount(<RecordRunModalVue utmMedium='Nav' />)
 
     cy.contains('Need help').should('have.attr', 'href', 'https://on.cypress.io/cypress-run-record-key?utm_medium=Nav&utm_source=Binary%3A+Launchpad&utm_content=')
   })

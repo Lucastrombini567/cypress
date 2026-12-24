@@ -4,12 +4,12 @@ import { mount } from '@cypress/react'
 
 describe('HelloX component', () => {
   it('works', () => {
-    mount(<HelloX name="SuperMan" />)
+    mount(<HelloX name='SuperMan' />)
     cy.contains('Hello SuperMan!')
   })
 
   it('renders Unicode', () => {
-    mount(<HelloX name="🌎" />)
+    mount(<HelloX name='🌎' />)
     cy.contains('Hello 🌎!')
   })
 })

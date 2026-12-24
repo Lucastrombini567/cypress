@@ -11,14 +11,14 @@ const specTabs = [
 
 export function ReactDesignSystemSample () {
   return (
-    <section data-cy="react-design-system">
-      <IconActionAddCircleLarge data-cy="react-icon" fillColor="indigo-500" strokeColor="white" />
-      <Button data-cy="react-button" variant="indigo-dark" size="32">
+    <section data-cy='react-design-system'>
+      <IconActionAddCircleLarge data-cy='react-icon' fillColor='indigo-500' strokeColor='white' />
+      <Button data-cy='react-button' variant='indigo-dark' size='32'>
         Run 3 specs
       </Button>
-      <Tabs data-cy="react-tabs" tabs={specTabs} activeId="specs" />
-      <Textbox data-cy="react-textbox" defaultValue="cypress/e2e/login.cy.ts" />
-      <Textbox data-cy="react-textbox-disabled" defaultValue="cypress/e2e/checkout.cy.ts" disabled />
+      <Tabs data-cy='react-tabs' tabs={specTabs} activeId='specs' />
+      <Textbox data-cy='react-textbox' defaultValue='cypress/e2e/login.cy.ts' />
+      <Textbox data-cy='react-textbox-disabled' defaultValue='cypress/e2e/checkout.cy.ts' disabled />
     </section>
   )
 }

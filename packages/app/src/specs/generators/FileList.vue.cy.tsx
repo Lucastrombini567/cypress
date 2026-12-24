@@ -9,7 +9,7 @@ const difficultFile = {
   fileExtension: '.vue',
 }
 
-const noResultsSlot = () => <div data-testid="no-results">No Results</div>
+const noResultsSlot = () => <div data-testid='no-results'>No Results</div>
 const noResultsSelector = '[data-testid=no-results]'
 const fileRowSelector = '[data-cy=file-list-row]'
 
@@ -25,7 +25,7 @@ describe('<FileList />', { viewportHeight: 500, viewportWidth: 400 }, () => {
       const selectFileSpy = cy.spy().as('selectFileSpy')
 
       cy.mount(() => (
-        <div class="m-2 min-w-[300px] resize overflow-auto">
+        <div class='m-2 min-w-[300px] resize overflow-auto'>
           <FileList onSelectFile={selectFileSpy} files={files} />
         </div>
       ))
@@ -59,7 +59,7 @@ describe('<FileList />', { viewportHeight: 500, viewportWidth: 400 }, () => {
       cy.mount(() => (
         <div>
           <button
-            data-testid="add-file"
+            data-testid='add-file'
             onClick={() => {
               files.value.push(allFiles[idx])
               idx++

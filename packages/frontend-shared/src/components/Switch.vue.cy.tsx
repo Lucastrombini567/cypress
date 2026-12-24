@@ -6,12 +6,12 @@ describe('<Switch />', () => {
     const valueRef = ref(false)
 
     cy.mount(() => (
-      <div class="p-6">
-        <label id="test-switch">Switch</label>
+      <div class='p-6'>
+        <label id='test-switch'>Switch</label>
         <Switch
           value={valueRef.value}
           onUpdate={(newVal) => (valueRef.value = newVal)}
-          labelId="test-switch"
+          labelId='test-switch'
         />
       </div>
     ))

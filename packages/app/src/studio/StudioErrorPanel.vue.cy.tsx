@@ -43,15 +43,15 @@ describe('<StudioErrorPanel />', () => {
       <StudioErrorPanel
         eventManager={mockEventManager}
         onRetry={() => {}}
-        title="Custom title"
-        message="Custom message"
+        title='Custom title'
+        message='Custom message'
         icon={() => {
           return h(IconCypressStudio, {
             size: '48',
             'fill-color': 'gray-500',
           })
         }}
-        learnMoreUrl="https://on.cypress.io/custom-learn-more-url"
+        learnMoreUrl='https://on.cypress.io/custom-learn-more-url'
       />,
     )
 

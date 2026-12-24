@@ -36,7 +36,7 @@ describe('<ButtonBar />', () => {
     const altFunction = cy.spy()
 
     cy.mount(() => (
-      <ButtonBar next={nextLabel} back={backLabel} nextFn={nextFn} backFn={backFn} altFn={altFunction} alt="Install manually" />
+      <ButtonBar next={nextLabel} back={backLabel} nextFn={nextFn} backFn={backFn} altFn={altFunction} alt='Install manually' />
     ))
 
     cy.findAllByLabelText('Install manually').click()
@@ -49,7 +49,7 @@ describe('<ButtonBar />', () => {
     const altFunction = cy.spy()
 
     cy.mount(() => (
-      <ButtonBar next="Waiting for you" back={backLabel} nextFn={nextFn} backFn={backFn} altFn={altFunction} mainVariant='pending' />
+      <ButtonBar next='Waiting for you' back={backLabel} nextFn={nextFn} backFn={backFn} altFn={altFunction} mainVariant='pending' />
     ))
 
     cy.contains('button', 'Waiting for you').find('svg').should('be.visible')

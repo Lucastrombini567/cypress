@@ -3,8 +3,8 @@ import CopyText from './CopyText.vue'
 describe('<CopyText />', () => {
   it('renders without overflow', { viewportWidth: 800, viewportHeight: 120 }, () => {
     cy.mount(() => (
-      <div class="p-6">
-        <CopyText text="https://www.test.test" />
+      <div class='p-6'>
+        <CopyText text='https://www.test.test' />
       </div>
     ))
 
@@ -16,7 +16,7 @@ describe('<CopyText />', () => {
     const text = 'yarn workspace @packages/frontend-shared cypress:run --record --key 123as4d56asda987das'
 
     cy.mount(() => (
-      <div class="p-6">
+      <div class='p-6'>
         <CopyText text={text} />
       </div>
     ))

@@ -18,41 +18,41 @@ const changesRequiredDescription = 'Please merge the code below with your existi
 describe('FileRow', () => {
   it('renders each status, the expected files, and expected styles', () => {
     cy.mount(() => (
-      <div class="w-full p-5">
+      <div class='w-full p-5'>
         <FileRow
-          status="valid"
+          status='valid'
           content={content}
-          filePath="cypress/integration/support.ts"
+          filePath='cypress/integration/support.ts'
           description={description}
-          fileExtension=".ts"
+          fileExtension='.ts'
         />
         <FileRow
-          status="changes"
+          status='changes'
           content={content}
-          filePath="cypress/integration/command.js"
+          filePath='cypress/integration/command.js'
           description={description}
-          fileExtension=".js"
+          fileExtension='.js'
         />
         <FileRow
-          status="skipped"
+          status='skipped'
           content={content}
-          filePath="cypress.config.js"
+          filePath='cypress.config.js'
           description={description}
-          fileExtension=".js"
+          fileExtension='.js'
         />
         <FileRow
-          status="error"
+          status='error'
           content={content}
-          filePath="cypress/integration/index.js"
+          filePath='cypress/integration/index.js'
           description={description}
-          fileExtension=".js"
+          fileExtension='.js'
         />
         <FileRow
-          status="valid"
+          status='valid'
           content={content}
-          filePath="cypress/integration/function.ts"
+          filePath='cypress/integration/function.ts'
           description={description}
-          fileExtension=".ts"
+          fileExtension='.ts'
         />
       </div>
     ))
@@ -86,20 +86,20 @@ describe('FileRow', () => {
 
   it('opens on click', () => {
     cy.mount(() => (
-      <div class="w-full p-5">
+      <div class='w-full p-5'>
         <FileRow
-          status="valid"
+          status='valid'
           content={content}
-          filePath="cypress/integration/support.js"
+          filePath='cypress/integration/support.js'
           description={description}
-          fileExtension=".js"
+          fileExtension='.js'
         />
         <FileRow
-          status="changes"
+          status='changes'
           content={content}
-          filePath="cypress/integration/command.js"
+          filePath='cypress/integration/command.js'
           description={description}
-          fileExtension=".js"
+          fileExtension='.js'
         />
       </div>
     ))
@@ -123,13 +123,13 @@ describe('FileRow', () => {
     const lorem = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
 
     cy.mount(() => (
-      <div class="w-full p-5">
+      <div class='w-full p-5'>
         <FileRow
-          status="changes"
+          status='changes'
           content={content}
-          filePath="cypress/integration/command.js"
+          filePath='cypress/integration/command.js'
           description={lorem}
-          fileExtension=".js"
+          fileExtension='.js'
         />
       </div>
     ))

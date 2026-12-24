@@ -8,7 +8,7 @@ describe('Stateless alert', () => {
     const spy = cy.spy().as('alert')
 
     cy.on('window:alert', spy)
-    mount(<HelloWorld name="React" />, { ReactDom })
+    mount(<HelloWorld name='React' />, { ReactDom })
   })
 
   it('shows link', () => {

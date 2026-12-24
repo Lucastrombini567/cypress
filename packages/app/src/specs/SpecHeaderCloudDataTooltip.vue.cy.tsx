@@ -66,7 +66,7 @@ describe('<SpecHeaderCloudDataTooltip />', () => {
         const showLoginConnectSpy = cy.spy().as('showLoginConnectSpy')
 
         return (
-          <div class="flex justify-around">
+          <div class='flex justify-around'>
             <SpecHeaderCloudDataTooltip
               gql={gql}
               mode={mode as any}

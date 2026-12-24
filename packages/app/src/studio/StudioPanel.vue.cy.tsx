@@ -17,13 +17,13 @@ describe('StudioPanel', () => {
       <StudioPanel
         isCertError={true}
         eventManager={mockEventManager}
-        studioStatus="IN_ERROR"
+        studioStatus='IN_ERROR'
         onStudioPanelClose={() => {}}
         canAccessStudioAI={true}
         userProjectStatusStore={mockUserProjectStatusStore}
         hasRequestedProjectAccess={false}
         requestProjectAccessMutation={mockRequestProjectAccessMutation}
-        autUrlSelector="https://example.com"
+        autUrlSelector='https://example.com'
         specDirtyDataStore={mockSpecDirtyDataStore}
         autSnapshotStore={mockAutSnapshotStore}
       />,

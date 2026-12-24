@@ -47,10 +47,10 @@ const mountSuccess = (viewer: TestCloudViewer = cloudViewer) => {
       result.cloudViewer.__typename = 'CloudUser'
     },
     render: (gqlVal) => (
-      <div class="border-current border h-[700px] resize overflow-auto">
+      <div class='border-current border h-[700px] resize overflow-auto'>
         <LoginModal
           gql={gqlVal}
-          utmMedium="testing"
+          utmMedium='testing'
         />
       </div>
     ),
@@ -63,7 +63,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
       cy.stubMutationResolver(Auth_LoginDocument, (defineResult) => defineResult({} as any))
 
       cy.mountFragment(LoginModalFragmentDoc, {
-        render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><LoginModal gql={gqlVal} utmMedium="testing" /></div>,
+        render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><LoginModal gql={gqlVal} utmMedium='testing' /></div>,
       })
 
       cy.contains('h2', 'Continue in your browser').should('be.visible')
@@ -85,10 +85,10 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
 
       cy.mountFragment(LoginModalFragmentDoc, {
         render: (gqlVal) => (
-          <div class="border-current border h-[700px] resize overflow-auto">
+          <div class='border-current border h-[700px] resize overflow-auto'>
             <LoginModal
               gql={gqlVal}
-              utmMedium="testing"
+              utmMedium='testing'
               autoStartAuth={true}
             />
           </div>
@@ -117,10 +117,10 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
           gqlVal.authState.browserOpened = true
 
           return (
-            <div class="border-current border h-[700px] resize overflow-auto">
+            <div class='border-current border h-[700px] resize overflow-auto'>
               <LoginModal
                 gql={gqlVal}
-                utmMedium="testing"
+                utmMedium='testing'
                 autoStartAuth={true}
               />
             </div>
@@ -137,7 +137,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
 
     it('renders signup copy for signup auth flow', () => {
       cy.mountFragment(LoginModalFragmentDoc, {
-        render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><LoginModal gql={gqlVal} authFlow="signup" utmMedium="testing" autoStartAuth={false} /></div>,
+        render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><LoginModal gql={gqlVal} authFlow='signup' utmMedium='testing' autoStartAuth={false} /></div>,
       })
 
       cy.contains('h2', 'Continue in your browser').should('be.visible')
@@ -149,7 +149,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
         render: (gqlVal) => {
           gqlVal.authState.browserOpened = true
 
-          return <div class="border-current border h-[700px] resize overflow-auto"><LoginModal gql={gqlVal} utmMedium="testing" autoStartAuth={false} /></div>
+          return <div class='border-current border h-[700px] resize overflow-auto'><LoginModal gql={gqlVal} utmMedium='testing' autoStartAuth={false} /></div>
         },
       })
 
@@ -179,8 +179,8 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
           result.authState.message = 'http://127.0.0.1:0000/redirect-to-auth'
         },
         render: (gqlVal) => (
-          <div class="border-current border h-[700px] resize overflow-auto">
-            <LoginModal gql={gqlVal} utmMedium="testing" />
+          <div class='border-current border h-[700px] resize overflow-auto'>
+            <LoginModal gql={gqlVal} utmMedium='testing' />
           </div>
         ),
       })
@@ -204,8 +204,8 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
           gqlVal.authState.message = errorText
 
           return (
-            <div class="border-current border h-[700px] resize overflow-auto">
-              <LoginModal gql={gqlVal} onCancel={cancelSpy} utmMedium="testing" />
+            <div class='border-current border h-[700px] resize overflow-auto'>
+              <LoginModal gql={gqlVal} onCancel={cancelSpy} utmMedium='testing' />
             </div>
           )
         },
@@ -247,7 +247,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
 
     it('renders correct components if there is no internet connection', () => {
       cy.mountFragment(LoginModalFragmentDoc, {
-        render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><LoginModal gql={gqlVal} utmMedium="testing" autoStartAuth={false} /></div>,
+        render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><LoginModal gql={gqlVal} utmMedium='testing' autoStartAuth={false} /></div>,
       })
 
       cy.goOffline()
@@ -260,7 +260,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
 
     it('shows login action when the internet is back', () => {
       cy.mountFragment(LoginModalFragmentDoc, {
-        render: (gqlVal) => <div class="border-current border h-[700px] resize overflow-auto"><LoginModal gql={gqlVal} utmMedium="testing" autoStartAuth={false} /></div>,
+        render: (gqlVal) => <div class='border-current border h-[700px] resize overflow-auto'><LoginModal gql={gqlVal} utmMedium='testing' autoStartAuth={false} /></div>,
       })
 
       cy.goOffline()
@@ -286,8 +286,8 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
 
   it('automatically closes tooltips on open', () => {
     const tooltipSlots = {
-      default: () => <div data-cy="tooltip-trigger">Trigger</div>,
-      popper: () => <div data-cy="tooltip-content">Tooltip Content</div>,
+      default: () => <div data-cy='tooltip-trigger'>Trigger</div>,
+      popper: () => <div data-cy='tooltip-content'>Tooltip Content</div>,
     }
     const isOpen = ref(false)
 
@@ -298,7 +298,7 @@ describe('<LoginModal />', { viewportWidth: 1000, viewportHeight: 750 }, () => {
         return (
           <div>
             <Tooltip v-slots={tooltipSlots} isInteractive />
-            {isOpen.value && <LoginModal gql={gqlVal} utmMedium="testing" autoStartAuth={false} />}
+            {isOpen.value && <LoginModal gql={gqlVal} utmMedium='testing' autoStartAuth={false} />}
           </div>
         )
       },

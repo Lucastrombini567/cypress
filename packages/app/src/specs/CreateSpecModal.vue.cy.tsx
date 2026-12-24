@@ -247,7 +247,7 @@ describe('playground', () => {
 
     cy.mount(() => (
       <>
-        <button data-testid="trigger" onClick={() => show.value = true}>Open Modal</button>
+        <button data-testid='trigger' onClick={() => show.value = true}>Open Modal</button>
         <br />
         <CreateSpecModal
           gql={{

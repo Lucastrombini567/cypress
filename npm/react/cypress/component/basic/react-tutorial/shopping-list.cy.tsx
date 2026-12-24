@@ -8,7 +8,7 @@ describe('Shopping list', () => {
   })
 
   it('renders', () => {
-    mount(<ShoppingList name="Mark" />)
+    mount(<ShoppingList name='Mark' />)
     cy.contains('h1', 'Mark')
   })
 })

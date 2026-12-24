@@ -9,8 +9,8 @@ export default function CounterWithHooks ({ initialCount = 0 }: { initialCount?:
 
   return (
     <>
-      <div className="counter">{count}</div>
-      <button id="increment" onClick={handleCountIncrement}>
+      <div className='counter'>{count}</div>
+      <button id='increment' onClick={handleCountIncrement}>
         +
       </button>
     </>

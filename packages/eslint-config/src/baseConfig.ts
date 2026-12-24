@@ -95,6 +95,7 @@ export const baseConfig = <InfiniteDepthConfigWithExtends[]>[
     rules: {
       '@stylistic/space-before-function-paren': ['error', 'always'],
       '@stylistic/comma-dangle': ['error', 'always-multiline'],
+      '@stylistic/jsx-quotes': ['error', 'prefer-single'],
       '@stylistic/multiline-ternary': 'off',
       // the following rules are very inconsistent across the codebase.
       // enabling them, even with customized options, may result in large diffs.
@@ -102,7 +103,6 @@ export const baseConfig = <InfiniteDepthConfigWithExtends[]>[
       '@stylistic/operator-linebreak': 'off',
       '@stylistic/quote-props': 'off',
       '@stylistic/jsx-one-expression-per-line': 'off',
-      '@stylistic/jsx-quotes': 'off',
     },
   },
 

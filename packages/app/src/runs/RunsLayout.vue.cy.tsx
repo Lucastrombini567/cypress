@@ -25,7 +25,7 @@ describe('<RunsLayout />', () => {
               runs={runs}
               allRunIds={['some-id']}
               isUsingGit={true}
-              latestRunUrl="https://cypress.io"
+              latestRunUrl='https://cypress.io'
               currentCommitInfo={{ sha: 'new-sha', message: 'a message' }}
             />
           )
@@ -72,7 +72,7 @@ describe('<RunsLayout />', () => {
               runs={runs}
               allRunIds={['some-id']}
               isUsingGit={true}
-              latestRunUrl="https://cypress.io"
+              latestRunUrl='https://cypress.io'
               currentCommitInfo={{ sha: 'new-sha', message: 'a message' }}
             />
           )
@@ -98,7 +98,7 @@ describe('<RunsLayout />', () => {
               runs={runs}
               allRunIds={[]}
               isUsingGit={true}
-              latestRunUrl="https://cypress.io"
+              latestRunUrl='https://cypress.io'
               currentCommitInfo={commitInfo}
             />
           )
@@ -126,7 +126,7 @@ describe('<RunsLayout />', () => {
               runs={runs}
               allRunIds={runIds}
               isUsingGit={true}
-              latestRunUrl="https://cypress.io"
+              latestRunUrl='https://cypress.io'
               currentCommitInfo={{ sha: 'some-sha', message: 'a message' }}
             />
           )

@@ -3,7 +3,7 @@ import React from 'react'
 import { mount } from '@cypress/react'
 
 it('renders', () => {
-  mount(<Square value="X" />)
+  mount(<Square value='X' />)
   cy.on('window:alert', cy.stub().as('alerted'))
   cy.get('.square')
   .should('have.text', 'X')

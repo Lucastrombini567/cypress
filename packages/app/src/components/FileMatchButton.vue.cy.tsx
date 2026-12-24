@@ -11,7 +11,7 @@ faker.seed(1)
 describe('<FileMatchButton />', () => {
   it('renders a small extension', () => {
     cy.mount(() => (
-      <div class="p-12">
+      <div class='p-12'>
         <FileMatchButton>
           *.jsx
         </FileMatchButton>
@@ -21,7 +21,7 @@ describe('<FileMatchButton />', () => {
 
   it('renders a long bit of text', () => {
     cy.mount(() => (
-      <div class="p-12">
+      <div class='p-12'>
         <FileMatchButton>
           { faker.lorem.paragraph(1) }
         </FileMatchButton>
@@ -33,7 +33,7 @@ describe('<FileMatchButton />', () => {
     const expanded = ref(false)
 
     cy.mount(() => (
-      <div class="p-12">
+      <div class='p-12'>
         <FileMatchButton
           // @ts-expect-error - the component's JSX types do not declare the onClick listener Vue binds as @click
           onClick={() => {

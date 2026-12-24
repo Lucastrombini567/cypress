@@ -15,10 +15,10 @@ export default function App () {
   }
 
   return (
-    <div className="cart">
+    <div className='cart'>
       <ul>
         {cart.map((item, k) => (
-          <li className="item" key={k}>
+          <li className='item' key={k}>
             {item}
           </li>
         ))}

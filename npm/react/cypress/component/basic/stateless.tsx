@@ -10,7 +10,7 @@ interface HelloWorldProps {
 const HelloWorld = ({ name, click }: HelloWorldProps) => {
   return (
     <div>
-      <a href="#" onClick={click(`Hi ${name}`)}>
+      <a href='#' onClick={click(`Hi ${name}`)}>
         Say Hi
       </a>
     </div>

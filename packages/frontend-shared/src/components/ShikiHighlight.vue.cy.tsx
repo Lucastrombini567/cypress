@@ -38,8 +38,8 @@ describe('<ShikiHighlight/>', { viewportWidth: 800, viewportHeight: 500 }, () =>
 
   it('playground', () => {
     cy.mount(() => (
-      <div class="p-12">
-        <ShikiHighlight code={devServerCode} lang="js" lineNumbers />
+      <div class='p-12'>
+        <ShikiHighlight code={devServerCode} lang='js' lineNumbers />
       </div>
     ))
 
@@ -60,8 +60,8 @@ describe('<ShikiHighlight/>', { viewportWidth: 800, viewportHeight: 500 }, () =>
     `
 
     cy.mount(() => (
-      <div class="p-12">
-        <ShikiHighlight code={code} lang="js" lineNumbers />
+      <div class='p-12'>
+        <ShikiHighlight code={code} lang='js' lineNumbers />
       </div>
     ))
     .get('.line')
@@ -72,32 +72,32 @@ describe('<ShikiHighlight/>', { viewportWidth: 800, viewportHeight: 500 }, () =>
 
   // TODO: (UNIFY-921) unskip when `wrap` prop is needed and working (currently used nowhere)
   it.skip('wraps long code without line numbers', { viewportWidth: 900, viewportHeight: 500 }, () => {
-    cy.mount(() => <div class="w-full p-12"><ShikiHighlight wrap code={code} lang="ts" /></div>)
+    cy.mount(() => <div class='w-full p-12'><ShikiHighlight wrap code={code} lang='ts' /></div>)
     cy.get('.shiki').should('be.visible')
   })
 
   // TODO: (UNIFY-921) unskip when `wrap` prop is needed and working (currently used nowhere)
   it.skip('wraps long code with line numbers', () => {
-    cy.mount(() => <div class="p-12"><ShikiHighlight lineNumbers wrap code={code} lang="ts" /></div>)
+    cy.mount(() => <div class='p-12'><ShikiHighlight lineNumbers wrap code={code} lang='ts' /></div>)
     cy.get('.shiki').should('be.visible')
   })
 
   it('render the code without arguments', () => {
-    cy.mount(() => <div class="p-12"><ShikiHighlight code={code} lang="ts" /></div>)
+    cy.mount(() => <div class='p-12'><ShikiHighlight code={code} lang='ts' /></div>)
     cy.get('.shiki').should('be.visible')
     cy.contains(code)
     cy.percySnapshot()
   })
 
   it('show line numbers when the prop is passed', () => {
-    cy.mount(() => <div class="p-12"><ShikiHighlight code={code} lang="ts" lineNumbers /></div>)
+    cy.mount(() => <div class='p-12'><ShikiHighlight code={code} lang='ts' lineNumbers /></div>)
     cy.get('.shiki').should('be.visible')
     cy.contains(code)
     cy.percySnapshot()
   })
 
   it('show line numbers with initial line when the prop is passed', () => {
-    cy.mount(() => <div class="p-12"><ShikiHighlight code={code} lang="ts" lineNumbers initialLine={10} /></div>)
+    cy.mount(() => <div class='p-12'><ShikiHighlight code={code} lang='ts' lineNumbers initialLine={10} /></div>)
     cy.get('.shiki').should('be.visible')
     cy.contains(code)
     cy.percySnapshot()
@@ -105,18 +105,18 @@ describe('<ShikiHighlight/>', { viewportWidth: 800, viewportHeight: 500 }, () =>
 
   describe('copy button', () => {
     it('should not render when specified "false"', () => {
-      cy.mount(() => <div class="p-12"><ShikiHighlight code={code} lang="ts" copyButton={false} /></div>)
+      cy.mount(() => <div class='p-12'><ShikiHighlight code={code} lang='ts' copyButton={false} /></div>)
       cy.get('button').should('not.exist')
     })
 
     it('should render when specified "true"', () => {
-      cy.mount(() => <div class="p-12"><ShikiHighlight code={code} lang="ts" copyButton={true} /></div>)
+      cy.mount(() => <div class='p-12'><ShikiHighlight code={code} lang='ts' copyButton={true} /></div>)
       cy.get('button').should('be.visible')
       cy.contains(code)
     })
 
     it('should remain visible when content becomes scrollable', () => {
-      cy.mount(() => <div class="h-10 p-12"><ShikiHighlight code={code.repeat(5)} lang="ts" copyButton={true} /></div>)
+      cy.mount(() => <div class='h-10 p-12'><ShikiHighlight code={code.repeat(5)} lang='ts' copyButton={true} /></div>)
       cy.get('button').validateWithinViewport()
 
       cy.scrollTo('bottom', { duration: 100 })

@@ -9,9 +9,9 @@ const CounterIsland = defineReactIsland(Counter)
 describe('ReactIsland', () => {
   it('renders a React component inside a Vue parent', () => {
     cy.mount(() => (
-      <main data-cy="vue-parent">
+      <main data-cy='vue-parent'>
         <h1>Project settings</h1>
-        <CounterIsland label="Specs run" count={3} />
+        <CounterIsland label='Specs run' count={3} />
       </main>
     ))
 
@@ -21,7 +21,7 @@ describe('ReactIsland', () => {
   it('re-renders React when Vue props change and keeps React state', () => {
     const count = ref(0)
 
-    cy.mount(() => <CounterIsland label="Specs run" count={count.value} />)
+    cy.mount(() => <CounterIsland label='Specs run' count={count.value} />)
 
     cy.contains('button', 'Click in React').click()
     cy.get('[data-cy="react-clicks"]').should('have.text', 'React clicks: 1')
@@ -37,7 +37,7 @@ describe('ReactIsland', () => {
   it('calls Vue callbacks passed as function props', () => {
     const count = ref(0)
 
-    cy.mount(() => <CounterIsland label="Specs run" count={count.value} onIncrement={() => count.value++} />)
+    cy.mount(() => <CounterIsland label='Specs run' count={count.value} onIncrement={() => count.value++} />)
 
     cy.contains('button', 'Increment from React').click()
     cy.contains('button', 'Increment from React').click()
@@ -57,7 +57,7 @@ describe('ReactIsland', () => {
     const owner = reactive({ name: 'Priya Raman' })
     const onPropsReceived = cy.stub().as('onPropsReceived')
 
-    cy.mount(() => <CounterIsland label="Specs run" count={1} owner={owner} onPropsReceived={onPropsReceived} />)
+    cy.mount(() => <CounterIsland label='Specs run' count={1} owner={owner} onPropsReceived={onPropsReceived} />)
 
     cy.get('[data-cy="react-owner"]').should('have.text', 'Owner: Priya Raman')
 
@@ -88,7 +88,7 @@ describe('ReactIsland', () => {
 
     owner.manager = owner
 
-    cy.mount(() => <CounterIsland label="Specs run" count={1} owner={owner} onPropsReceived={onPropsReceived} />)
+    cy.mount(() => <CounterIsland label='Specs run' count={1} owner={owner} onPropsReceived={onPropsReceived} />)
 
     cy.get('@onPropsReceived').should(() => {
       const props = onPropsReceived.lastCall.args[0]
@@ -102,7 +102,7 @@ describe('ReactIsland', () => {
   it('passes an object changed in place as the same object, so memoized children need replaced data', () => {
     const owner = ref({ name: 'Priya Raman' })
 
-    cy.mount(() => <CounterIsland label="Specs run" count={1} owner={owner.value} />)
+    cy.mount(() => <CounterIsland label='Specs run' count={1} owner={owner.value} />)
 
     cy.get('[data-cy="react-memo-owner"]').should('have.text', 'Memoized owner: Priya Raman')
 
@@ -140,8 +140,8 @@ describe('ReactIsland', () => {
 
     cy.mount(() => (
       <div>
-        <ReactIsland data-cy="direct-island" component={Summary} props={{ label: 'Specs run' }} />
-        <CounterIsland data-cy="defined-island" label="Specs run" count={1} onPropsReceived={onPropsReceived} />
+        <ReactIsland data-cy='direct-island' component={Summary} props={{ label: 'Specs run' }} />
+        <CounterIsland data-cy='defined-island' label='Specs run' count={1} onPropsReceived={onPropsReceived} />
       </div>
     ))
 
@@ -152,14 +152,14 @@ describe('ReactIsland', () => {
   })
 
   it('renders a component and props passed to ReactIsland directly, with class on the container', () => {
-    cy.mount(() => <ReactIsland class="p-4" component={Counter} props={{ label: 'Specs run', count: 2 }} />)
+    cy.mount(() => <ReactIsland class='p-4' component={Counter} props={{ label: 'Specs run', count: 2 }} />)
 
     cy.get('[data-cy="react-label"]').should('have.text', 'Specs run: 2')
     cy.get('[data-cy="react-counter"]').parent().should('have.class', 'p-4')
   })
 
   it('puts class and style on the container for a defined island', () => {
-    cy.mount(() => <CounterIsland class="p-4" style={{ width: '300px' }} label="Specs run" count={2} />)
+    cy.mount(() => <CounterIsland class='p-4' style={{ width: '300px' }} label='Specs run' count={2} />)
 
     cy.get('[data-cy="react-counter"]').parent()
     .should('have.class', 'p-4')
@@ -171,8 +171,8 @@ describe('ReactIsland', () => {
     const onUnmount = cy.stub().as('onUnmount')
 
     cy.mount(() => (
-      <div data-cy="vue-parent">
-        {show.value && <CounterIsland label="Specs run" count={1} onUnmount={onUnmount} />}
+      <div data-cy='vue-parent'>
+        {show.value && <CounterIsland label='Specs run' count={1} onUnmount={onUnmount} />}
       </div>
     ))
 

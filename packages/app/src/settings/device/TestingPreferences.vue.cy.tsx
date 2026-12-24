@@ -5,7 +5,7 @@ describe('<TestingPreferences />', () => {
   it('renders the title and description', () => {
     cy.mountFragment(TestingPreferencesFragmentDoc, {
       render: (gql) => (
-        <div class="p-[24px]">
+        <div class='p-[24px]'>
           <TestingPreferences gql={gql} />
         </div>
       ),
@@ -23,7 +23,7 @@ describe('<TestingPreferences />', () => {
         }
       },
       render: (gql) => (
-        <div class="p-[24px]">
+        <div class='p-[24px]'>
           <TestingPreferences gql={gql} />
         </div>
       ),

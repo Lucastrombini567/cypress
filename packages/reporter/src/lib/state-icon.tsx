@@ -50,7 +50,7 @@ const StateIcon: React.FC<Props> = observer((props: Props) => {
           <IconStatusQueuedOutline
             {...rest}
             size={iconSize || '16'}
-            strokeColor="gray-700"
+            strokeColor='gray-700'
           />
         )
     )
@@ -63,7 +63,7 @@ const StateIcon: React.FC<Props> = observer((props: Props) => {
         <IconStatusQueuedOutline
           {...rest}
           size={iconSize || '16'}
-          strokeColor="gray-700"
+          strokeColor='gray-700'
         />
       )
   )

@@ -36,7 +36,7 @@ describe('<SpecsList />', { keystrokeDelay: 0 }, () => {
       },
       render: (gqlVal) => {
         return (
-          <div class="h-[850px]">
+          <div class='h-[850px]'>
             <SpecsList gql={gqlVal} onShowCreateSpecModal={showCreateSpecModalSpy} mostRecentUpdate={null} />
           </div>
         )

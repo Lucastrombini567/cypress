@@ -7,7 +7,7 @@ describe('<AutoProvisionProjectIdModal />', () => {
 
   function mountModal (onClose?: () => void) {
     cy.mount(() => (
-      <div class="h-screen">
+      <div class='h-screen'>
         <AutoProvisionProjectIdModal
           projectId={projectId}
           configFilePath={configFilePath}

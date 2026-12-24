@@ -7,8 +7,8 @@ import './tic-tac-toe.css'
 // for now need a constructor, otherwise getting "Weak map" key
 const BoardWrap = ({ squares, onPlay }: Pick<BoardProps, 'squares' | 'onPlay'>) => {
   return (
-    <div className="game">
-      <div className="game-board">
+    <div className='game'>
+      <div className='game-board'>
         <Board squares={squares} onPlay={onPlay} />
       </div>
     </div>

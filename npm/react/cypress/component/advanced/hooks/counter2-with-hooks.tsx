@@ -11,7 +11,7 @@ export default function Counter2WithHooks () {
   return (
     <div>
       <p>You clicked {count} times</p>
-      <button id="increment" onClick={() => setCount(count + 1)}>
+      <button id='increment' onClick={() => setCount(count + 1)}>
         Click me
       </button>
     </div>

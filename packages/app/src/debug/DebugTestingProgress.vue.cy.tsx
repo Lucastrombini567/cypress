@@ -5,8 +5,8 @@ import { createRelevantRunSpecChangeEvent } from '@packages/data-context/test/gr
 describe('<DebugTestingProgress />', () => {
   it('renders as expected', () => {
     cy.mount(() => (
-      <div class="p-4">
-        <DebugTestingProgress runId="123" />
+      <div class='p-4'>
+        <DebugTestingProgress runId='123' />
       </div>
     ))
 
@@ -37,8 +37,8 @@ describe('<DebugTestingProgress />', () => {
     cy.clock(now)
 
     cy.mount(() => (
-      <div class="p-4">
-        <DebugTestingProgress runId="123" />
+      <div class='p-4'>
+        <DebugTestingProgress runId='123' />
       </div>
     ))
 

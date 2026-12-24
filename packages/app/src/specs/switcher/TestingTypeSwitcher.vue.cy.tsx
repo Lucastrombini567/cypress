@@ -6,7 +6,7 @@ describe('<TestingTypeSwitcher />', () => {
 
     cy.mount(
       <TestingTypeSwitcher
-        viewedTestingType="e2e"
+        viewedTestingType='e2e'
         isCtConfigured
         isE2eConfigured={false}
         onSelectTestingType={stub}
@@ -33,7 +33,7 @@ describe('<TestingTypeSwitcher />', () => {
 
     cy.mount(
       <TestingTypeSwitcher
-        viewedTestingType="e2e"
+        viewedTestingType='e2e'
         isCtConfigured
         isE2eConfigured={true}
         onSelectTestingType={stub}
@@ -49,7 +49,7 @@ describe('<TestingTypeSwitcher />', () => {
 
     cy.mount(
       <TestingTypeSwitcher
-        viewedTestingType="component"
+        viewedTestingType='component'
         isCtConfigured
         isE2eConfigured={false}
         onSelectTestingType={stub}

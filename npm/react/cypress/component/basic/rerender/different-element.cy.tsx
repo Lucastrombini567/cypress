@@ -10,8 +10,8 @@ it('should properly handle swapping components', () => {
     return <div style={{ backgroundColor: 'blue' }}>{differentProp}</div>
   }
 
-  mount(<Component1 input="0" />).then(({ rerender }) => {
-    rerender(<Component2 differentProp="1" />).get('body')
+  mount(<Component1 input='0' />).then(({ rerender }) => {
+    rerender(<Component2 differentProp='1' />).get('body')
     .should('contain', '1')
     // TODO: Why is this not working?
     // TODO: Valid this will work with React 16~18.

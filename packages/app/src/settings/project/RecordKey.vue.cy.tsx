@@ -11,8 +11,8 @@ describe('<RecordKey />', () => {
         res.key = key
       },
       render: (gql) => (
-        <div class="py-4 px-8">
-          <RecordKey gql={gql} manageKeysUrl="http://project.cypress.io/settings" />
+        <div class='py-4 px-8'>
+          <RecordKey gql={gql} manageKeysUrl='http://project.cypress.io/settings' />
         </div>
       ),
     })

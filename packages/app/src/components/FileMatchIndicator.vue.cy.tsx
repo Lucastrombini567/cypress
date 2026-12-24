@@ -6,7 +6,7 @@ faker.seed(1)
 describe('<FileMatchIndicator />', () => {
   it('renders a reasonable length text', () => {
     cy.mount(() => (
-      <div class="p-12">
+      <div class='p-12'>
         <FileMatchIndicator>
           No Matches
         </FileMatchIndicator>
@@ -16,7 +16,7 @@ describe('<FileMatchIndicator />', () => {
 
   it('renders a long bit of text', () => {
     cy.mount(() => (
-      <div class="p-12">
+      <div class='p-12'>
         <FileMatchIndicator>
           { faker.lorem.paragraph(1) }
         </FileMatchIndicator>

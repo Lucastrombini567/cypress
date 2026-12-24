@@ -5,7 +5,7 @@ import { Button } from './Button'
 
 describe('Button', () => {
   it('renders orange styles', () => {
-    mount(<Button name="Orange" orange />)
+    mount(<Button name='Orange' orange />)
 
     cy.get('div > button')
     .parent()

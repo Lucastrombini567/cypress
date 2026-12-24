@@ -13,9 +13,9 @@ describe('ChooseExternalEditor', { viewportHeight: 400, viewportWidth: 300 }, ()
       },
       render: (gql) => {
         return (
-          <div class="p-[16px]">
-            <label id="example-label">Mock Choose Editor</label>
-            <ChooseExternalEditor gql={gql} labelId="example-label" />
+          <div class='p-[16px]'>
+            <label id='example-label'>Mock Choose Editor</label>
+            <ChooseExternalEditor gql={gql} labelId='example-label' />
           </div>
         )
       },
@@ -48,7 +48,7 @@ describe('ChooseExternalEditor', { viewportHeight: 400, viewportWidth: 300 }, ()
 
         result.localSettings.preferences.preferredEditorBinary = 'nano'
       },
-      render: (gql) => <ChooseExternalEditor gql={gql} labelId="example-label" />,
+      render: (gql) => <ChooseExternalEditor gql={gql} labelId='example-label' />,
     })
 
     cy.contains('button', 'Nano').find('svg').not('[data-testid=icon-caret]').should('be.visible')

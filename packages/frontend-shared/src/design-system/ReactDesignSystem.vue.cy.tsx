@@ -11,10 +11,10 @@ function computedStyle ($el: JQuery<HTMLElement | SVGElement>, property: string)
 describe('@cypress-design React components', () => {
   beforeEach(() => {
     cy.mount(() => (
-      <div class="text-gray-800">
-        <IconActionAddCircleLarge data-cy="vue-icon" fillColor="indigo-500" strokeColor="white" />
-        <div data-cy="reference-bg" class="bg-indigo-500" />
-        <div data-cy="reference-disabled-bg" class="bg-gray-50" />
+      <div class='text-gray-800'>
+        <IconActionAddCircleLarge data-cy='vue-icon' fillColor='indigo-500' strokeColor='white' />
+        <div data-cy='reference-bg' class='bg-indigo-500' />
+        <div data-cy='reference-disabled-bg' class='bg-gray-50' />
         <ReactDesignSystemSampleIsland />
       </div>
     ))

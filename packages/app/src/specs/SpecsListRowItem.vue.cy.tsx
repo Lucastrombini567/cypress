@@ -8,7 +8,7 @@ describe('SpecItem', () => {
       <SpecsListRowItem
         isLeaf={true}
         route={{ path: '/specs/runner', query: { file: '' } }}
-        gridColumns="grid-cols-[1fr,1fr]"
+        gridColumns='grid-cols-[1fr,1fr]'
         onToggleRow={toggleRowHandler}
         // @ts-expect-error - the component's JSX types do not declare vSlots
         vSlots={{
@@ -37,7 +37,7 @@ describe('SpecItem', () => {
     cy.mount(() => (
       <SpecsListRowItem
         isLeaf={false}
-        gridColumns="grid-cols-[1fr]"
+        gridColumns='grid-cols-[1fr]'
         onToggleRow={toggleRowHandler}
         // @ts-expect-error - the component's JSX types do not declare vSlots
         vSlots={{

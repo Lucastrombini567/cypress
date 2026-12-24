@@ -6,7 +6,7 @@ describe('<RunConnectSuccessAlert />', { viewportHeight: 400 }, () => {
     cy.mountFragment(RunsConnectSuccessAlertFragmentDoc, {
       render: (gqlVal) => {
         return (
-          <div class="bg-gray-100 h-screen p-3">
+          <div class='bg-gray-100 h-screen p-3'>
             <RunsConnectSuccessAlert gql={gqlVal} />
           </div>
         )
@@ -22,7 +22,7 @@ describe('<RunConnectSuccessAlert />', { viewportHeight: 400 }, () => {
       cy.mountFragment(RunsConnectSuccessAlertFragmentDoc, {
         render: (gqlVal) => {
           return (
-            <div class="bg-gray-100 h-screen p-3">
+            <div class='bg-gray-100 h-screen p-3'>
               <RunsConnectSuccessAlert gql={gqlVal} />
             </div>
           )
@@ -37,7 +37,7 @@ describe('<RunConnectSuccessAlert />', { viewportHeight: 400 }, () => {
       cy.mountFragment(RunsConnectSuccessAlertFragmentDoc, {
         render: (gqlVal) => {
           return (
-            <div class="bg-gray-100 h-screen p-3">
+            <div class='bg-gray-100 h-screen p-3'>
               <RunsConnectSuccessAlert gql={gqlVal} />
             </div>
           )

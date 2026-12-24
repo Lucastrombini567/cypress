@@ -8,10 +8,10 @@ describe('<PromoAction />', () => {
     cy.mount(
       <PromoAction
         action={action}
-        leftLabel="1 of 3"
-        rightLabel="Next"
+        leftLabel='1 of 3'
+        rightLabel='Next'
         rightIcon={IconChevronRightSmall}
-        class="m-[8px]"
+        class='m-[8px]'
       />,
     )
 
@@ -29,8 +29,8 @@ describe('<PromoAction />', () => {
       <PromoAction
         action={action}
         leftIcon={IconActionRestart}
-        rightLabel="Reset"
-        class="m-[8px]"
+        rightLabel='Reset'
+        class='m-[8px]'
       />,
     )
 

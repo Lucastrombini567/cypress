@@ -8,7 +8,7 @@ describe('Shopping list', () => {
   })
 
   it('shows FB list', () => {
-    mount(<ShoppingList name="Facebook" />)
+    mount(<ShoppingList name='Facebook' />)
     cy.get('li').should('have.length', 3)
   })
 })

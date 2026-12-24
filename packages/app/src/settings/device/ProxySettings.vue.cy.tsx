@@ -11,7 +11,7 @@ describe('<ProxySettings />', {
         ctx.localSettings.preferences.proxyServer = 'proxy-server'
         ctx.localSettings.preferences.proxyBypass = 'proxy-bypass'
       },
-      render: (gql) => <div class="p-[24px]"><ProxySettings gql={gql} /></div>,
+      render: (gql) => <div class='p-[24px]'><ProxySettings gql={gql} /></div>,
     })
 
     cy.contains('h2', 'Proxy settings')
@@ -25,7 +25,7 @@ describe('<ProxySettings />', {
 
   it('renders the title and description', () => {
     cy.mountFragment(ProxySettingsFragmentDoc, {
-      render: (gql) => <div class="p-[24px]"><ProxySettings gql={gql} /></div>,
+      render: (gql) => <div class='p-[24px]'><ProxySettings gql={gql} /></div>,
     })
 
     cy.findByText('Cypress auto-detected the following proxy settings from your operating system.').should('be.visible')
@@ -34,7 +34,7 @@ describe('<ProxySettings />', {
 
   it('renders empty', () => {
     cy.mountFragment(ProxySettingsFragmentDoc, {
-      render: (gql) => <div class="p-[24px]"><ProxySettings gql={gql} /></div>,
+      render: (gql) => <div class='p-[24px]'><ProxySettings gql={gql} /></div>,
     })
 
     cy.findByText('Proxy bypass list')

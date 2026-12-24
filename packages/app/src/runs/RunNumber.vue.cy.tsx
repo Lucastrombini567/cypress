@@ -8,7 +8,7 @@ describe('<RunNumber />', () => {
     STATUSES.forEach((status) => {
       it(`status = '${status}'`, () => {
         cy.mount(() => (
-          <div class="flex m-2">
+          <div class='flex m-2'>
             <RunNumber status={status} value={123} />
           </div>
         ))
@@ -22,7 +22,7 @@ describe('<RunNumber />', () => {
     STATUSES.forEach((status) => {
       it(`status = '${status}'`, () => {
         cy.mount(() => (
-          <div class="flex m-2 group">
+          <div class='flex m-2 group'>
             <RunNumber status={status} value={123} is-actionable={true} />
           </div>
         ))

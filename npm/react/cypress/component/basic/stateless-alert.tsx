@@ -16,7 +16,7 @@ const HelloWorld = ({ name, click }: HelloWorldProps) => {
 
   return (
     <div>
-      <a href="#" onClick={sayHi}>
+      <a href='#' onClick={sayHi}>
         Say Hi
       </a>
     </div>

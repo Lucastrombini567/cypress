@@ -13,7 +13,7 @@ describe('<UpdateCypressModal />', { viewportWidth: 1000, viewportHeight: 750 },
         latestVersion={latestVersion}
         show={true}
         onClose={handleClose}
-        installCommand="npm i "
+        installCommand='npm i '
       />
     ))
 
@@ -32,11 +32,11 @@ describe('<UpdateCypressModal />', { viewportWidth: 1000, viewportHeight: 750 },
   it('renders project-specific instructions when a project name prop is present', () => {
     cy.mount(() => (
       <UpdateCypressModal
-        projectName="test-project"
+        projectName='test-project'
         installedVersion={installedVersion}
         latestVersion={latestVersion}
         show={true}
-        installCommand="npm i "
+        installCommand='npm i '
       />
     ))
 

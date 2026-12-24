@@ -140,7 +140,7 @@ describe('<BaseError />', () => {
         result.errorStack = customStack
       },
       render: (gqlVal) => (
-        <div class="p-[16px]">
+        <div class='p-[16px]'>
           <BaseError gql={gqlVal} />
         </div>
       ),

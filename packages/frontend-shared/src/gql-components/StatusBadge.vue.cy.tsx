@@ -13,7 +13,7 @@ describe('<StatusBadge />', () => {
     }
 
     cy.mount(() => (
-      <div class="p-6">
+      <div class='p-6'>
         <StatusBadge
           title={title.value}
           status={status.value}

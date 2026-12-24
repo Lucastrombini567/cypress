@@ -17,7 +17,7 @@ it('renders user data', () => {
     })
   })
 
-  mount(<User id="123" />)
+  mount(<User id='123' />)
   cy.contains('summary', fakeUser.name).click()
   cy.contains('strong', fakeUser.age).should('be.visible')
   cy.contains(fakeUser.address)

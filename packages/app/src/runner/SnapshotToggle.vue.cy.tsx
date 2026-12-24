@@ -4,7 +4,7 @@ describe('<SnapshotToggle/>', () => {
   it('renders two segments', () => {
     const messages = [{ text: '1', id: '1' }, { text: '2', id: '2' }]
 
-    cy.mount(() => (<SnapshotToggle class="m-20" messages={messages} />))
+    cy.mount(() => (<SnapshotToggle class='m-20' messages={messages} />))
 
     .get('body')
     .findByText('2')
@@ -20,7 +20,7 @@ describe('<SnapshotToggle/>', () => {
   it('renders longer text', () => {
     const messages = [{ text: 'Request', id: '1' }, { text: 'Response', id: '2' }]
 
-    cy.mount(() => (<SnapshotToggle class="m-20" messages={messages} />))
+    cy.mount(() => (<SnapshotToggle class='m-20' messages={messages} />))
 
     .get('body')
     .findByText('Request')
@@ -38,7 +38,7 @@ describe('<SnapshotToggle/>', () => {
 
     const onSelectSpy = cy.spy().as('onSelect')
 
-    cy.mount(() => (<SnapshotToggle class="m-20" onSelect={onSelectSpy} messages={messages} />))
+    cy.mount(() => (<SnapshotToggle class='m-20' onSelect={onSelectSpy} messages={messages} />))
 
     cy.get('body')
     .findByText('Request')

@@ -16,7 +16,7 @@ describe('<CreateSpecCard />', { viewportWidth: 400, viewportHeight: 400 }, () =
     const longDescription = `This is some description text to explain how we import stuff using this button. Specifically, we're going to create specs from your user input. Also, this is a very long description to test how our CreateSpecCard resizes.`
 
     cy.mount(() => (
-      <div class="m-12">
+      <div class='m-12'>
         <CreateSpecCard icon={DocumentCode} header={longHeader} description={longDescription} />
       </div>
     )).get(specCardSelector)
@@ -28,7 +28,7 @@ describe('<CreateSpecCard />', { viewportWidth: 400, viewportHeight: 400 }, () =
 
   it('renders with normal length text', () => {
     cy.mount(() => (
-      <div class="m-12">
+      <div class='m-12'>
         <CreateSpecCard icon={DocumentCode} header={header} description={shortDescription} />
       </div>
     )).get(specCardSelector)
@@ -38,7 +38,7 @@ describe('<CreateSpecCard />', { viewportWidth: 400, viewportHeight: 400 }, () =
 
   it('renders the icon passed in', () => {
     cy.mount(() => (
-      <div class="m-12">
+      <div class='m-12'>
         <CreateSpecCard icon={DocumentCode} header={header} description={shortDescription} />
       </div>
     )).get(iconSelector)
@@ -49,7 +49,7 @@ describe('<CreateSpecCard />', { viewportWidth: 400, viewportHeight: 400 }, () =
     const onClickSpy = cy.spy().as('onClickSpy')
 
     cy.mount(() => (
-      <div class="m-12">
+      <div class='m-12'>
         <CreateSpecCard
           icon={DocumentCode}
           header={header}

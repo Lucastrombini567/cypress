@@ -4,7 +4,7 @@ describe('<LastUpdatedHeader />', () => {
   const popperContentSelector = '.v-popper__popper--shown'
 
   function mountWithProps (isGitAvailable: boolean) {
-    cy.mount(() => <div class="flex justify-around"><LastUpdatedHeader isGitAvailable={isGitAvailable} /></div>)
+    cy.mount(() => <div class='flex justify-around'><LastUpdatedHeader isGitAvailable={isGitAvailable} /></div>)
   }
 
   it('mounts correctly with git available', () => {

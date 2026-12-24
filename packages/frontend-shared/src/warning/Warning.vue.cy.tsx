@@ -15,9 +15,9 @@ We're going to print out some \`console.log('cool code')\` and see how well it f
 describe('<Warning />', () => {
   it('renders with title and message', () => {
     cy.mount(() => (
-      <div class="p-4">
+      <div class='p-4'>
         <Warning
-          data-testid="warning"
+          data-testid='warning'
           title={title}
           message={message}
         />
@@ -42,7 +42,7 @@ describe('<Warning />', () => {
     }
 
     cy.mount(() => (
-      <div class="p-4">
+      <div class='p-4'>
         <Warning
           title={title}
           message={message}
@@ -60,7 +60,7 @@ describe('<Warning />', () => {
     const messagePlusLink = `${message}[Learn more](https://on.cypress.io/git-info)`
 
     cy.mount(() => (
-      <div class="p-4">
+      <div class='p-4'>
         <Warning
           title={title}
           message={messagePlusLink}

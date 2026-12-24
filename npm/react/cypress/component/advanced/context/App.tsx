@@ -7,7 +7,7 @@ export default function App () {
   // Any component can read it, no matter how deep it is.
   // In this example, we're passing "dark" as the current value.
   return (
-    <ThemeContext.Provider value="dark">
+    <ThemeContext.Provider value='dark'>
       <Toolbar />
     </ThemeContext.Provider>
   )

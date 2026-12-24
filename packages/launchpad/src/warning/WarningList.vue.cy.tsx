@@ -21,7 +21,7 @@ describe('<WarningList />', () => {
       onResult (result) {
         result.warnings = []
       },
-      render: (gqlVal) => <div class="p-4"><WarningList gql={gqlVal} /></div>,
+      render: (gqlVal) => <div class='p-4'><WarningList gql={gqlVal} /></div>,
     })
 
     cy.get(warningSelector).should('not.exist')
@@ -35,7 +35,7 @@ describe('<WarningList />', () => {
           secondWarning,
         ]
       },
-      render: (gqlVal) => <div class="p-4"><WarningList gql={gqlVal} /></div>,
+      render: (gqlVal) => <div class='p-4'><WarningList gql={gqlVal} /></div>,
     })
 
     cy.get(warningSelector).should('have.length', 2)
@@ -55,7 +55,7 @@ describe('<WarningList />', () => {
       onResult (result) {
         result.warnings = [firstWarning, secondWarning]
       },
-      render: (gqlVal) => <div class="p-4"><WarningList gql={gqlVal} /></div>,
+      render: (gqlVal) => <div class='p-4'><WarningList gql={gqlVal} /></div>,
     })
 
     cy.get(warningSelector).should('have.length', 2)

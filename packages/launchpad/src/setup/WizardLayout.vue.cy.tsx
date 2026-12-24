@@ -4,7 +4,7 @@ describe('<WizardLayout />', () => {
   it('playground', { viewportWidth: 800, viewportHeight: 600 }, () => {
     cy.mount(() => (
       <WizardLayout>
-        <div class="h-20 border-jade-600 border flex items-center justify-center">
+        <div class='h-20 border-jade-600 border flex items-center justify-center'>
           content
         </div>
       </WizardLayout>
@@ -18,7 +18,7 @@ describe('<WizardLayout />', () => {
 
     cy.mount(() => (
       <WizardLayout backFn={backFn} nextFn={nextFn} skipFn={skipFn}>
-        <div class="h-20 border-jade-600 border flex items-center justify-center">
+        <div class='h-20 border-jade-600 border flex items-center justify-center'>
           content
         </div>
       </WizardLayout>
@@ -41,7 +41,7 @@ describe('<WizardLayout />', () => {
 
     cy.mount(() => (
       <WizardLayout backFn={backFn} back={back} nextFn={nextFn} next={next} skipFn={skipFn} skip={skip}>
-        <div class="h-20 border-jade-600 border flex items-center justify-center">
+        <div class='h-20 border-jade-600 border flex items-center justify-center'>
           content
         </div>
       </WizardLayout>
@@ -57,7 +57,7 @@ describe('<WizardLayout />', () => {
       <WizardLayout>
         {{
           default: () => (
-            <div class="h-20 border-jade-600 border flex items-center justify-center">
+            <div class='h-20 border-jade-600 border flex items-center justify-center'>
               content
             </div>
           ),

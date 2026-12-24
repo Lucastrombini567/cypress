@@ -34,7 +34,7 @@ const Header: React.FC<ReporterHeaderProps> = observer(({ appState, events = def
               size='32'
               className='toggle-specs-button'
               variant='outline-dark'
-              aria-controls="reporter-inline-specs-list"
+              aria-controls='reporter-inline-specs-list'
               aria-expanded={appState.isSpecsListOpen}
               onClick={() => {
                 action('toggle:spec:list', () => {

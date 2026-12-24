@@ -15,7 +15,7 @@ describe('<Experiments />', { viewportWidth: 800, viewportHeight: 600 }, () => {
     cy.mountFragment(ExperimentsFragmentDoc, {
       render (gql) {
         return (
-          <div class="py-4 px-8">
+          <div class='py-4 px-8'>
             <Experiments gql={gql} />
           </div>
         )

@@ -7,7 +7,7 @@ function Button () {
 
 describe('mounting a div', () => {
   it('works', () => {
-    mount(<div className="example">Works</div>)
+    mount(<div className='example'>Works</div>)
     cy.contains('Works').should('be.visible')
   })
 

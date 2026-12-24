@@ -7,7 +7,7 @@ function Square ({ value: valueAsProp }: { value?: string }) {
   const [valueAsState, setValueAsState] = useState<string | null | undefined>(null)
 
   return (
-    <button className="square" onClick={() => setValueAsState(valueAsProp)}>
+    <button className='square' onClick={() => setValueAsState(valueAsProp)}>
       {valueAsState}
     </button>
   )
@@ -17,7 +17,7 @@ describe('Square', () => {
   it('changes value on click', () => {
     const selector = 'button.square'
 
-    mount(<Square value="X" />)
+    mount(<Square value='X' />)
     // initially button is blank
     cy.get(selector).should('have.text', '')
     // but it changes text on click

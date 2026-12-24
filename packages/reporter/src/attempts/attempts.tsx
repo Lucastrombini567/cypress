@@ -26,7 +26,7 @@ const NoCommands = () => (
 
 const AttemptHeader = ({ index, state }: { index: number, state: TestState }) => (
   <span className='attempt-tag'>
-    <StateIcon state={state} className="attempt-state" iconSize='8' />
+    <StateIcon state={state} className='attempt-state' iconSize='8' />
     <span className='attempt-tag-text'>
       Attempt {index + 1}
     </span>

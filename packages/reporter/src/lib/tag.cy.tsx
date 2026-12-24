@@ -106,10 +106,10 @@ describe('Tag', () => {
     cy.mount(
       <MockCommandContainer>
         <Tag
-          content="Alias"
+          content='Alias'
           type='primitive'
           count={3}
-          customClassName="command-alias"
+          customClassName='command-alias'
         />
       </MockCommandContainer>,
     )

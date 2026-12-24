@@ -5,7 +5,7 @@ describe('<TestingTypePromo />', () => {
     it('triggers event on button click', () => {
       const stub = cy.stub().as('activateTestingType')
 
-      cy.mount(<TestingTypePromo testingType="component" onActivateTestingType={stub} />)
+      cy.mount(<TestingTypePromo testingType='component' onActivateTestingType={stub} />)
 
       cy.get('button').click()
 
@@ -13,7 +13,7 @@ describe('<TestingTypePromo />', () => {
     })
 
     it('has expected utm params on links', () => {
-      cy.mount(<TestingTypePromo testingType="component" />)
+      cy.mount(<TestingTypePromo testingType='component' />)
 
       cy.findByTestId('testing-type-promo-guide-link').should('have.attr', 'href').and((href) => {
         const params = new URL(href as any as string).searchParams
@@ -40,7 +40,7 @@ describe('<TestingTypePromo />', () => {
 
   describe('e2e testing', () => {
     it('renders', () => {
-      cy.mount(<TestingTypePromo testingType="e2e" />)
+      cy.mount(<TestingTypePromo testingType='e2e' />)
 
       cy.percySnapshot()
     })
@@ -48,7 +48,7 @@ describe('<TestingTypePromo />', () => {
     it('triggers event on button click', () => {
       const stub = cy.stub().as('activateTestingType')
 
-      cy.mount(<TestingTypePromo testingType="e2e" onActivateTestingType={stub} />)
+      cy.mount(<TestingTypePromo testingType='e2e' onActivateTestingType={stub} />)
 
       cy.get('button').click()
 
@@ -56,7 +56,7 @@ describe('<TestingTypePromo />', () => {
     })
 
     it('has expected utm params on links', () => {
-      cy.mount(<TestingTypePromo testingType="e2e" />)
+      cy.mount(<TestingTypePromo testingType='e2e' />)
 
       cy.findByTestId('testing-type-promo-guide-link').should('have.attr', 'href').and((href) => {
         const params = new URL(href as any as string).searchParams

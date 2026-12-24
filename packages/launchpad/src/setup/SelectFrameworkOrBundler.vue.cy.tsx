@@ -20,7 +20,7 @@ const manyOptions: Readonly<Option[]> = [
 
 describe('<SelectFrameworkOrBundler />', () => {
   it('renders the name', () => {
-    cy.mount(() => <SelectFrameworkOrBundler selectorType="framework" label="Front-end Framework" options={[]} />)
+    cy.mount(() => <SelectFrameworkOrBundler selectorType='framework' label='Front-end Framework' options={[]} />)
 
     cy.contains('Front-end Framework').should('exist')
   })
@@ -28,10 +28,10 @@ describe('<SelectFrameworkOrBundler />', () => {
   it('shows detected flag', () => {
     cy.mount(() => (
       <SelectFrameworkOrBundler
-        label="Front-end Framework"
-        selectorType="framework"
+        label='Front-end Framework'
+        selectorType='framework'
         options={manyOptions}
-        value="react"
+        value='react'
       />
     ))
 
@@ -42,9 +42,9 @@ describe('<SelectFrameworkOrBundler />', () => {
   it('shows a placeholder when no value is specified', () => {
     cy.mount(() => (
       <SelectFrameworkOrBundler
-        selectorType="framework"
-        label="Front-end Framework"
-        placeholder="placeholder"
+        selectorType='framework'
+        label='Front-end Framework'
+        placeholder='placeholder'
         options={[
           {
             name: 'VueJs',
@@ -62,9 +62,9 @@ describe('<SelectFrameworkOrBundler />', () => {
   it('shows a community integration', () => {
     cy.mount(() => (
       <SelectFrameworkOrBundler
-        selectorType="framework"
-        label="Front-end Framework"
-        placeholder="placeholder"
+        selectorType='framework'
+        label='Front-end Framework'
+        placeholder='placeholder'
         options={[
           {
             name: 'Solid.js',
@@ -84,7 +84,7 @@ describe('<SelectFrameworkOrBundler />', () => {
 
   it('should select the value', () => {
     cy.mount(() => (
-      <SelectFrameworkOrBundler selectorType="framework" label="Front-end Framework" options={manyOptions} value="react" />
+      <SelectFrameworkOrBundler selectorType='framework' label='Front-end Framework' options={manyOptions} value='react' />
     ))
 
     cy.contains('button', 'React.js').should('exist')
@@ -95,8 +95,8 @@ describe('<SelectFrameworkOrBundler />', () => {
 
     cy.mount(() => (
       <SelectFrameworkOrBundler
-        label="Front-end Framework"
-        selectorType="framework"
+        label='Front-end Framework'
+        selectorType='framework'
         options={manyOptions}
         value={val.value}
         onSelectFramework={(newVal: string) => {
@@ -114,7 +114,7 @@ describe('<SelectFrameworkOrBundler />', () => {
     cy.mount(() => (
       <div>
         <div>click out</div>
-        <SelectFrameworkOrBundler selectorType="framework" label="Front-end Framework" options={manyOptions} value="vue" />
+        <SelectFrameworkOrBundler selectorType='framework' label='Front-end Framework' options={manyOptions} value='vue' />
       </div>
     ))
 

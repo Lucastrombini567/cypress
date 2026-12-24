@@ -21,7 +21,7 @@ describe('test/test.tsx', () => {
     }
 
     cy.mount(
-      <div className="runnable suite">
+      <div className='runnable suite'>
         <Test
           model={model as unknown as TestModel}
           appState={appState as unknown as AppState}
@@ -55,7 +55,7 @@ describe('test/test.tsx', () => {
     }
 
     cy.mount(
-      <div className="runnable suite">
+      <div className='runnable suite'>
         <Test
           model={model as unknown as TestModel}
           appState={appState as unknown as AppState}

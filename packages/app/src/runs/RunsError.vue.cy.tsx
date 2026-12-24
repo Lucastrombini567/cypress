@@ -8,11 +8,11 @@ describe('<RunsError />', () => {
       name: 'RunsError',
       render () {
         return (
-          <div class="h-screen">
+          <div class='h-screen'>
             <RunsError
-              message="Cannot connect to Cypress Cloud"
-              icon="error"
-              buttonText="Request Access"
+              message='Cannot connect to Cypress Cloud'
+              icon='error'
+              buttonText='Request Access'
               buttonIcon={PaperAirplaneIcon}
             >
             The request timed out when trying to retrieve the recorded runs from Cypress Cloud. <br />
@@ -29,11 +29,11 @@ describe('<RunsError />', () => {
       name: 'RunsError',
       render () {
         return (
-          <div class="h-screen">
+          <div class='h-screen'>
             <RunsError
-              message="Request access to view the recorded runs."
-              icon="access"
-              buttonText="Request Access"
+              message='Request access to view the recorded runs.'
+              icon='access'
+              buttonText='Request Access'
               buttonIcon={PaperAirplaneIcon}
             >
             This is a private project that you do not currently have access to. <br />

@@ -15,10 +15,10 @@ function App () {
   }, [])
 
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <h1 className="App-title">Welcome to React</h1>
+    <div className='App'>
+      <header className='App-header'>
+        <img src={logo} className='App-logo' alt='logo' />
+        <h1 className='App-title'>Welcome to React</h1>
       </header>
       <pre>isLoading: {String(isLoading)}</pre>
       <LoadingIndicator isLoading={isLoading}>

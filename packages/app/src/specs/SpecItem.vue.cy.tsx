@@ -4,8 +4,8 @@ describe('SpecItem', () => {
   it('renders a SpecItem', () => {
     cy.mount(() => (
       <div>
-        <SpecItem fileName="Render" extension=".cy.tsx"></SpecItem>
-        <SpecItem fileName="FirstThreeHighlighted" extension=".cy.tsx" indexes={[0, 1, 2]}></SpecItem>
+        <SpecItem fileName='Render' extension='.cy.tsx'></SpecItem>
+        <SpecItem fileName='FirstThreeHighlighted' extension='.cy.tsx' indexes={[0, 1, 2]}></SpecItem>
       </div>
     ))
 
@@ -49,7 +49,7 @@ describe('SpecItem', () => {
 
     cy.mount(() => (
       <div>
-        <SpecItem fileName={specFileName} extension=".cy.tsx"></SpecItem>
+        <SpecItem fileName={specFileName} extension='.cy.tsx'></SpecItem>
       </div>
     ))
 

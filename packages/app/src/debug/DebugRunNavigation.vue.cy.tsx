@@ -26,7 +26,7 @@ function mountDebugDetailedView (data: {
     },
     render (gqlData) {
       return (
-        <div style="margin: 10px">
+        <div style='margin: 10px'>
           <DebugRunNavigation runs={gqlData.allRuns!} currentRunNumber={data.currentRun.runNumber!} currentCommitInfo={data.currentCommitInfo} cloudProjectUrl={data.cloudProjectUrl} />
         </div>
       )

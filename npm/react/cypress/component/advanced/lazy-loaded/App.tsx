@@ -4,7 +4,7 @@ const OtherComponent = React.lazy(() => import('./OtherComponent'))
 
 export default function App () {
   return (
-    <div className="app">
+    <div className='app'>
       <Suspense fallback={null}>
         <OtherComponent />
       </Suspense>

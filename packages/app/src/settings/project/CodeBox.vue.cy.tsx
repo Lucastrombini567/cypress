@@ -5,8 +5,8 @@ import IconOctothorpe from '~icons/cy/octothorpe_x16.svg'
 describe('<CodeBox/>', () => {
   it('renders the code', () => {
     cy.mount(() => (
-      <div class="p-12 resize-x overflow-auto">
-        <CodeBox code="123456789" prefixIcon={IconOctothorpe} />
+      <div class='p-12 resize-x overflow-auto'>
+        <CodeBox code='123456789' prefixIcon={IconOctothorpe} />
       </div>
     ))
 
@@ -15,8 +15,8 @@ describe('<CodeBox/>', () => {
 
   it('renders the confidential', () => {
     cy.mount(() => (
-      <div class="p-12 resize-x overflow-auto">
-        <CodeBox confidential code="123456789" prefixIcon={IconOctothorpe} />
+      <div class='p-12 resize-x overflow-auto'>
+        <CodeBox confidential code='123456789' prefixIcon={IconOctothorpe} />
       </div>
     ))
 
@@ -27,8 +27,8 @@ describe('<CodeBox/>', () => {
 
   it('renders the icon', () => {
     cy.mount(() => (
-      <div class="p-12 resize-x overflow-auto">
-        <CodeBox code="123456789" prefixIcon={() => <IconOctothorpe data-cy="icon" />} />
+      <div class='p-12 resize-x overflow-auto'>
+        <CodeBox code='123456789' prefixIcon={() => <IconOctothorpe data-cy='icon' />} />
       </div>
     ))
 

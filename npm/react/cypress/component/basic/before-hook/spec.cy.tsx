@@ -4,7 +4,7 @@ import { mount } from '@cypress/react'
 const Hello = ({ children }: { children?: React.ReactNode }) => {
   return (
     <>
-      <div className="hello">Hello there!</div>
+      <div className='hello'>Hello there!</div>
       {children}
     </>
   )
@@ -16,7 +16,7 @@ describe('mount in before hook', () => {
   beforeEach(() => {
     mount(
       <Hello>
-        <div className="inside">Inner div</div>
+        <div className='inside'>Inner div</div>
       </Hello>,
     )
   })

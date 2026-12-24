@@ -19,12 +19,12 @@ describe('<Radio />', () => {
     const value = ref('private')
 
     cy.mount(() => (
-      <div class="px-[24px]">
+      <div class='px-[24px]'>
         <Radio
           onUpdate:value={(val) => value.value = val}
           value={value.value}
-          name="projectAccess"
-          label="Project Access"
+          name='projectAccess'
+          label='Project Access'
           options={options}
         />
       </div>
@@ -40,12 +40,12 @@ describe('<Radio />', () => {
     const value = ref('private')
 
     cy.mount(() => (
-      <div class="px-[24px]">
+      <div class='px-[24px]'>
         <Radio
           onUpdate:value={(val) => value.value = val}
           value={value.value}
-          name="projectAccess"
-          label="Project Access"
+          name='projectAccess'
+          label='Project Access'
           options={options}
           v-slots={{
             option: ({ option, checked }) => <div>foo - {option.label} {checked ? '(checked)' : ''}</div>,

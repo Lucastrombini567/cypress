@@ -20,7 +20,7 @@ describe('<NoSpecsPage />', { viewportHeight: 655, viewportWidth: 1032 }, () => 
           }
         },
         render: (gql) => {
-          return <NoSpecsPage gql={gql} isDefaultSpecPattern={true} title="Create your first spec" />
+          return <NoSpecsPage gql={gql} isDefaultSpecPattern={true} title='Create your first spec' />
         },
       })
     })
@@ -53,7 +53,7 @@ describe('<NoSpecsPage />', { viewportHeight: 655, viewportWidth: 1032 }, () => 
           }
         },
         render: (gql) => {
-          return <NoSpecsPage gql={gql} isDefaultSpecPattern={true} title="Create your first spec" />
+          return <NoSpecsPage gql={gql} isDefaultSpecPattern={true} title='Create your first spec' />
         },
       })
     })
@@ -90,7 +90,7 @@ describe('<NoSpecsPage />', { viewportHeight: 655, viewportWidth: 1032 }, () => 
         },
         render: (gql) => {
           return (
-            <NoSpecsPage gql={gql} onShowCreateSpecModal={showCreateSpecModal} isDefaultSpecPattern={false} title="No specs found" />
+            <NoSpecsPage gql={gql} onShowCreateSpecModal={showCreateSpecModal} isDefaultSpecPattern={false} title='No specs found' />
           )
         },
       })

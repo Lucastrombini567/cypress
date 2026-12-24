@@ -44,7 +44,7 @@ describe('<SpecRunSummary />', { keystrokeDelay: 0 }, () => {
 
     createdAt.setFullYear(createdAt.getFullYear() - 1)
     run.createdAt = createdAt.toISOString()
-    cy.mount(<SpecRunSummary run={run} specFileNoExtension="mySpecFile" specFileExtension=".spec.ts" />)
+    cy.mount(<SpecRunSummary run={run} specFileNoExtension='mySpecFile' specFileExtension='.spec.ts' />)
   }
 
   context('passing', () => {

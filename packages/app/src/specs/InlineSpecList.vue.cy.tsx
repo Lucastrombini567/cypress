@@ -24,7 +24,7 @@ describe('InlineSpecList', () => {
     },
     render: (gqlValue) => {
       return (
-        <div class="bg-gray-1000">
+        <div class='bg-gray-1000'>
           <InlineSpecList gql={gqlValue}></InlineSpecList>
         </div>
       )
@@ -106,7 +106,7 @@ describe('InlineSpecList', () => {
           _gqlValue = gqlValue
 
           return (
-            <div class="bg-gray-1000">
+            <div class='bg-gray-1000'>
               <InlineSpecList gql={gqlValue}></InlineSpecList>
             </div>
           )

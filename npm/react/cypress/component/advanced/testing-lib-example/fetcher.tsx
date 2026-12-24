@@ -19,10 +19,10 @@ export default function Fetcher ({ url }: { url: string }) {
 
   return (
     <div>
-      <button onClick={fetchGreeting} disabled={buttonClicked} role="button">
+      <button onClick={fetchGreeting} disabled={buttonClicked} role='button'>
         {buttonText}
       </button>
-      {greeting ? <h1 role="heading">{greeting}</h1> : null}
+      {greeting ? <h1 role='heading'>{greeting}</h1> : null}
     </div>
   )
 }

@@ -6,9 +6,9 @@ it('says hello to different people', () => {
   mount(<Hello />)
   cy.contains('Hey, stranger')
 
-  mount(<Hello name="Jenny" />)
+  mount(<Hello name='Jenny' />)
   cy.contains('Hello, Jenny!')
 
-  mount(<Hello name="Margaret" />)
+  mount(<Hello name='Margaret' />)
   cy.contains('Hello, Margaret!')
 })

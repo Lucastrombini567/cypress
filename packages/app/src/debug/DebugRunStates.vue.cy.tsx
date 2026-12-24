@@ -98,8 +98,8 @@ describe('Debug page states', () => {
               __typename: 'UsageLimitExceeded',
               monthlyTests: 100,
             }]}
-            overLimitActionType="CONTACT_ADMIN"
-            overLimitActionUrl="#"
+            overLimitActionType='CONTACT_ADMIN'
+            overLimitActionUrl='#'
             runAgeDays={60}
           />,
         )
@@ -116,8 +116,8 @@ describe('Debug page states', () => {
               __typename: 'UsageLimitExceeded',
               monthlyTests: 100,
             }]}
-            overLimitActionType="UPGRADE"
-            overLimitActionUrl="#"
+            overLimitActionType='UPGRADE'
+            overLimitActionUrl='#'
             runAgeDays={60}
           />,
         )
@@ -136,8 +136,8 @@ describe('Debug page states', () => {
               __typename: 'DataRetentionLimitExceeded',
               dataRetentionDays: 30,
             }]}
-            overLimitActionType="CONTACT_ADMIN"
-            overLimitActionUrl="#"
+            overLimitActionType='CONTACT_ADMIN'
+            overLimitActionUrl='#'
             runAgeDays={60}
           />,
         )
@@ -154,8 +154,8 @@ describe('Debug page states', () => {
               __typename: 'DataRetentionLimitExceeded',
               dataRetentionDays: 30,
             }]}
-            overLimitActionType="UPGRADE"
-            overLimitActionUrl="#"
+            overLimitActionType='UPGRADE'
+            overLimitActionUrl='#'
             runAgeDays={60}
           />,
         )
@@ -177,8 +177,8 @@ describe('Debug page states', () => {
               __typename: 'UsageLimitExceeded',
               monthlyTests: 30,
             }]}
-            overLimitActionType="UPGRADE"
-            overLimitActionUrl="#"
+            overLimitActionType='UPGRADE'
+            overLimitActionUrl='#'
             runAgeDays={60}
           />,
         )

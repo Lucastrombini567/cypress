@@ -31,7 +31,7 @@ describe('Debug page empty states', { defaultCommandTimeout: 250 }, () => {
       const slotVariableStub = cy.stub().as('slot')
 
       mountWithGql(
-        <DebugEmptyView title="My Title" cohort="Z">
+        <DebugEmptyView title='My Title' cohort='Z'>
           {{
             cta: slotVariableStub,
           }}

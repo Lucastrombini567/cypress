@@ -10,7 +10,7 @@ export default function Toggle (props: { onChange: (on: boolean) => void }) {
         setState((previousState) => !previousState)
         props.onChange(!state)
       }}
-      data-testid="toggle"
+      data-testid='toggle'
     >
       {state === true ? 'Turn off' : 'Turn on'}
     </button>

@@ -19,7 +19,7 @@ describe('InlineSpecListHeader', () => {
     cy.wrap(specFilterModel).as('specFilterModel')
 
     cy.mount(() => (
-      <div class="bg-gray-1000">
+      <div class='bg-gray-1000'>
         <InlineSpecListHeader {...propsWithDefaults} specFilterModel={specFilterModel.value} />
       </div>
     ))

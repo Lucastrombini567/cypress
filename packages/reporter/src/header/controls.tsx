@@ -45,7 +45,7 @@ const Controls: React.FC<Props> = observer(({ events = defaultEvents, appState }
           <div>
             <Button size='20' variant='outline-dark' aria-label={appState.studioSingleTestActive ? 'Run test' : 'Rerun all tests'} className='restart' onClick={emit('restart')}>
               {appState.studioActive ? (
-                <IconActionRestart transform="scale(-1 1)" strokeColor={iconStrokeColor} />
+                <IconActionRestart transform='scale(-1 1)' strokeColor={iconStrokeColor} />
               ) : (
                 <IconActionRestart strokeColor={iconStrokeColor} />
               )}

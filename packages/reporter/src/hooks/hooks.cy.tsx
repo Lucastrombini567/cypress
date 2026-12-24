@@ -14,8 +14,8 @@ describe('hooks/hooks.tsx', () => {
     } as unknown as HookModel
 
     cy.mount(
-      <div className="runnable suite">
-        <div className="hooks-container">
+      <div className='runnable suite'>
+        <div className='hooks-container'>
           <Hook model={model} showNumber={false} scrollIntoView={() => {}} />
         </div>
       </div>,

@@ -17,12 +17,12 @@ describe('<Promo />', () => {
 
     cy.mount(
       <Promo
-        campaign="_campaign_"
-        medium="_medium_"
+        campaign='_campaign_'
+        medium='_medium_'
       >
         {{
           header: () => (
-            <PromoHeader title="Title!">
+            <PromoHeader title='Title!'>
               {{
                 description: () => (
                   <h2>Description...</h2>
@@ -37,8 +37,8 @@ describe('<Promo />', () => {
             if (step === 0) {
               return (
                 <PromoCard
-                  title="Card #1"
-                  body="Card Description"
+                  title='Card #1'
+                  body='Card Description'
                 >
                   {{
                     image: () => (
@@ -47,8 +47,8 @@ describe('<Promo />', () => {
                     action: () => (
                       <PromoAction
                         action={goForward}
-                        left-label="1 of 2"
-                        right-label="Next"
+                        left-label='1 of 2'
+                        right-label='Next'
                         right-icon={IconChevronRightSmall}
                       />
                     ),
@@ -60,8 +60,8 @@ describe('<Promo />', () => {
             if (step === 1) {
               return (
                 <PromoCard
-                  title="Card #2"
-                  body="Card Description"
+                  title='Card #2'
+                  body='Card Description'
                 >
                   {{
                     image: () => (
@@ -70,7 +70,7 @@ describe('<Promo />', () => {
                     action: () => (
                       <PromoAction
                         action={reset}
-                        right-label="Reset"
+                        right-label='Reset'
                         left-icon={IconActionRestart}
                       />
                     ),

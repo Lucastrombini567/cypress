@@ -6,7 +6,7 @@ import './tic-tac-toe.css'
 it('renders', () => {
   const onClick = cy.stub()
 
-  mount(<Square value="O" onClick={onClick} />)
+  mount(<Square value='O' onClick={onClick} />)
   cy.get('.square')
   .should('have.text', 'O')
   .click()

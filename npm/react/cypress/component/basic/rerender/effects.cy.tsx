@@ -17,16 +17,16 @@ it('should not run unmount effect cleanup when rerendering', () => {
     return <div>{input}</div>
   }
 
-  mount(<Component input="0" />).then(({ rerender }) => {
+  mount(<Component input='0' />).then(({ rerender }) => {
     expect(layoutEffectCleanup).to.have.been.callCount(0)
     expect(effectCleanup).to.have.been.callCount(0)
 
-    rerender(<Component input="0" />).then(() => {
+    rerender(<Component input='0' />).then(() => {
       expect(layoutEffectCleanup).to.have.been.callCount(0)
       expect(effectCleanup).to.have.been.callCount(0)
     })
 
-    rerender(<Component input="1" />).then(() => {
+    rerender(<Component input='1' />).then(() => {
       expect(layoutEffectCleanup).to.have.been.callCount(1)
       expect(effectCleanup).to.have.been.callCount(0)
     })
@@ -49,11 +49,11 @@ it('should run unmount effect cleanup when unmounting', () => {
     return <div>{input}</div>
   }
 
-  mount(<Component input="0" />).then(({ rerender }) => {
+  mount(<Component input='0' />).then(({ rerender }) => {
     expect(layoutEffectCleanup).to.have.been.callCount(0)
     expect(effectCleanup).to.have.been.callCount(0)
 
-    rerender(<Component input="1" />).then(() => {
+    rerender(<Component input='1' />).then(() => {
       expect(layoutEffectCleanup).to.have.been.callCount(0)
       expect(effectCleanup).to.have.been.callCount(0)
     })

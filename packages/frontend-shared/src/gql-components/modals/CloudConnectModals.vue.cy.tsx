@@ -41,8 +41,8 @@ describe('<CloudConnectModals />', () => {
       },
       render (gql) {
         return (
-          <div class="h-screen">
-            <CloudConnectModals utmMedium="testing" gql={gql} />
+          <div class='h-screen'>
+            <CloudConnectModals utmMedium='testing' gql={gql} />
           </div>
         )
       },

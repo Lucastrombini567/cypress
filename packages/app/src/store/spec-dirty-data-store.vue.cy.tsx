@@ -8,23 +8,23 @@ const TestComponent = defineComponent({
 
     return () => (
       <div>
-        <div data-cy="is-dirty">{store.isDirty().toString()}</div>
-        <div data-cy="dirty-modules">{JSON.stringify(store.getDirtyModules())}</div>
-        <div data-cy="studio-dirty">{store.getDirtyStateForKey('STUDIO')?.toString() || 'undefined'}</div>
+        <div data-cy='is-dirty'>{store.isDirty().toString()}</div>
+        <div data-cy='dirty-modules'>{JSON.stringify(store.getDirtyModules())}</div>
+        <div data-cy='studio-dirty'>{store.getDirtyStateForKey('STUDIO')?.toString() || 'undefined'}</div>
         <button
-          data-cy="set-studio-dirty"
+          data-cy='set-studio-dirty'
           onClick={() => store.setDirtyStateForKey('STUDIO', true)}
         >
           Set Studio Dirty
         </button>
         <button
-          data-cy="set-studio-clean"
+          data-cy='set-studio-clean'
           onClick={() => store.setDirtyStateForKey('STUDIO', false)}
         >
           Set Studio Clean
         </button>
         <button
-          data-cy="reset-dirty-state"
+          data-cy='reset-dirty-state'
           onClick={() => store.resetDirtyState()}
         >
           Reset Dirty State

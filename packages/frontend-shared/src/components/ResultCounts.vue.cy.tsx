@@ -42,10 +42,10 @@ describe('<ResultCounts />', () => {
   it('renders string range values', () => {
     cy.mount(() => (
       <ResultCounts
-        totalFailed="1-2"
-        totalPassed="2-20"
-        totalPending="5-5"
-        totalSkipped="10-1"
+        totalFailed='1-2'
+        totalPassed='2-20'
+        totalPending='5-5'
+        totalSkipped='10-1'
       />
     ))
 

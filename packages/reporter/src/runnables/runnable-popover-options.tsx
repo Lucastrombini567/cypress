@@ -139,83 +139,83 @@ export const RunnablePopoverOptions: React.FC<Props> = observer(({
   const popoverContent = isOpen && (
     <div
       ref={popoverRef}
-      className="runnable-popover"
-      data-cy="more-options-runnable-popover"
+      className='runnable-popover'
+      data-cy='more-options-runnable-popover'
       style={{
         top: `${popoverPosition.top}px`,
         left: `${popoverPosition.left}px`,
       }}
     >
-      <div className="runnable-popover-section">
-        <div className="runnable-popover-section-title">This spec</div>
+      <div className='runnable-popover-section'>
+        <div className='runnable-popover-section-title'>This spec</div>
 
         <button
-          className="runnable-popover-item"
+          className='runnable-popover-item'
           onClick={handleOpenInIDE}
-          data-cy="runnable-popover-open-ide"
+          data-cy='runnable-popover-open-ide'
         >
-          <IconWindowCodeEditor strokeColor="gray-500" fillColor="gray-500" />
+          <IconWindowCodeEditor strokeColor='gray-500' fillColor='gray-500' />
           <span>Open in IDE</span>
         </button>
 
         <button
-          className="runnable-popover-item"
+          className='runnable-popover-item'
           onClick={handleNewTest}
-          data-cy="runnable-popover-new-test"
+          data-cy='runnable-popover-new-test'
         >
-          <IconActionAddMedium strokeColor="gray-500" />
+          <IconActionAddMedium strokeColor='gray-500' />
           <span>New test</span>
         </button>
       </div>
 
-      <div className="runnable-popover-section">
-        <div className="runnable-popover-section-title">Testing preferences</div>
+      <div className='runnable-popover-section'>
+        <div className='runnable-popover-section-title'>Testing preferences</div>
 
-        <div className="runnable-popover-item-with-toggle">
-          <div className="runnable-popover-item-with-toggle-content">
-            <div className="runnable-popover-item-text">
-              <span className="runnable-popover-item-label">Show HTTP requests</span>
+        <div className='runnable-popover-item-with-toggle'>
+          <div className='runnable-popover-item-with-toggle-content'>
+            <div className='runnable-popover-item-text'>
+              <span className='runnable-popover-item-label'>Show HTTP requests</span>
             </div>
             <Switch
-              data-cy="show-http-requests-switch"
+              data-cy='show-http-requests-switch'
               value={appState.showFetchRequests}
               onUpdate={action('toggle:show:http:requests', toggleShowFetchRequests)}
             />
           </div>
         </div>
 
-        <div className="runnable-popover-item-with-toggle">
-          <div className="runnable-popover-item-with-toggle-content">
-            <div className="runnable-popover-item-text">
-              <span className="runnable-popover-item-label">Auto-scrolling</span>
+        <div className='runnable-popover-item-with-toggle'>
+          <div className='runnable-popover-item-with-toggle-content'>
+            <div className='runnable-popover-item-text'>
+              <span className='runnable-popover-item-label'>Auto-scrolling</span>
             </div>
             <Switch
-              data-cy="auto-scroll-switch"
+              data-cy='auto-scroll-switch'
               value={appState.autoScrollingUserPref}
               onUpdate={action('toggle:auto:scrolling', toggleAutoScrollingUserPref)}
             />
           </div>
-          <span className="runnable-popover-item-description">
+          <span className='runnable-popover-item-description'>
               Automatically scroll the command log while the tests are running.
           </span>
         </div>
 
       </div>
 
-      <div className="runnable-popover-section">
-        <div className="runnable-popover-section-title">Studio preferences</div>
-        <div className="runnable-popover-item-with-toggle">
-          <div className="runnable-popover-item-with-toggle-content">
-            <div className="runnable-popover-item-text">
-              <span className="runnable-popover-item-label">Code editor line wrap</span>
+      <div className='runnable-popover-section'>
+        <div className='runnable-popover-section-title'>Studio preferences</div>
+        <div className='runnable-popover-item-with-toggle'>
+          <div className='runnable-popover-item-with-toggle-content'>
+            <div className='runnable-popover-item-text'>
+              <span className='runnable-popover-item-label'>Code editor line wrap</span>
             </div>
             <Switch
-              data-cy="code-editor-line-wrap-switch"
+              data-cy='code-editor-line-wrap-switch'
               value={appState.codeEditorLineWrap}
               onUpdate={action('toggle:code:editor:line:wrap', toggleCodeEditorLineWrap)}
             />
           </div>
-          <span className="runnable-popover-item-description">
+          <span className='runnable-popover-item-description'>
             Wrap long lines instead of scrolling horizontally.
           </span>
         </div>
@@ -226,11 +226,11 @@ export const RunnablePopoverOptions: React.FC<Props> = observer(({
   const buttonComponent = () => (
     <div>
       <Button
-        size="32"
-        variant="outline-indigo"
-        aria-label="Options"
+        size='32'
+        variant='outline-indigo'
+        aria-label='Options'
         aria-expanded={isOpen}
-        data-cy="runnable-options-button"
+        data-cy='runnable-options-button'
         onClick={togglePopover}
         className={cs('runnable-options-button', {
           'runnable-options-button-border': !isOpen,
@@ -243,7 +243,7 @@ export const RunnablePopoverOptions: React.FC<Props> = observer(({
 
   return (
     <>
-      <div className="runnable-popover-container" ref={buttonContainerRef}>
+      <div className='runnable-popover-container' ref={buttonContainerRef}>
         {
           isOpen ? buttonComponent() : (
             <Tooltip placement='bottom' title={<p>Options</p>} className='cy-tooltip'>

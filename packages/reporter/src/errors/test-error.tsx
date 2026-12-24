@@ -123,9 +123,9 @@ const TestError: React.FC<TestErrorProps> = ({ err, groupLevel = 0, testId, comm
               hideExpander={true}
               headerClass='runnable-err-stack-expander'
               headerExtras={(
-                <FlashOnClick onClick={_onPrint} message="Printed output to your console">
+                <FlashOnClick onClick={_onPrint} message='Printed output to your console'>
                   <div
-                    className="runnable-err-print"
+                    className='runnable-err-print'
                     onKeyDown={onEnterOrSpace(() => events.emit('show:error', { err, groupLevel, testId, commandId }))}
                     role='button'
                     tabIndex={0}
